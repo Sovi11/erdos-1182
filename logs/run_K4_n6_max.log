@@ -1,0 +1,15 @@
+   m=4 n=6 e=11 bad    witness after   260 rounds,     5.1s
+   m=4 n=6 e=10 bad    witness after   801 rounds,    64.3s
+   m=4 n=6 e=10 bad    witness after   179 rounds,     6.1s
+   m=4 n=6 e=10 bad    witness after   205 rounds,     7.6s
+   m=4 n=6 e= 9 GOOD   UNSAT after   173 rounds,    51600 lazy clauses,    10.4s
+   m=4 n=6 e= 9 GOOD   UNSAT after   176 rounds,    52500 lazy clauses,     9.4s
+   m=4 n=6 e= 9 GOOD   UNSAT after   126 rounds,    37380 lazy clauses,    12.1s
+   m=4 n=6 e= 9 GOOD   UNSAT after   113 rounds,    33600 lazy clauses,     8.5s
+   m=4 n=6 e= 9 GOOD   UNSAT after   129 rounds,    38400 lazy clauses,    16.9s
+   m=4 n=6 e= 9 GOOD   UNSAT after   165 rounds,    47660 lazy clauses,     8.5s
+   m=4 n=6 e= 9 GOOD   UNSAT after   107 rounds,    31680 lazy clauses,     5.8s
+   m=4 n=6 e= 9 GOOD   UNSAT after   175 rounds,    51254 lazy clauses,    16.2s
+   m=4 n=6 e= 9 bad    witness after   362 rounds,    43.2s
+m=4 n=6 N=16 connected=112 good=64  F_m(n)=7  f_m(n)=9  h_m(n)=9  {'unsat_runs': 8, 'sat_runs': 15, 'by_containment': 56, 'by_pool': 33}  225.6s
+   good/total by edges: 5:6/6  6:13/13  7:19/19  8:18/22  9:8/20  10:0/14  11:0/9  12:0/5  13:0/2  14:0/1  15:0/1

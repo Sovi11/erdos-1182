@@ -1,0 +1,16 @@
+exact replay: exponent <= -0.0005 on {sum u = 1, 0 <= u_i <= 0.4001}, random 10-regular graph plus 0.03 n independent random edges; decimal precision 100
+   ... 5000 regions certified exactly, stack 16, 28s
+   ... 10000 regions certified exactly, stack 23, 58s
+   ... 15000 regions certified exactly, stack 20, 87s
+   ... 20000 regions certified exactly, stack 26, 117s
+   ... 25000 regions certified exactly, stack 12, 147s
+   ... 30000 regions certified exactly, stack 25, 180s
+   ... 35000 regions certified exactly, stack 14, 219s
+   ... 40000 regions certified exactly, stack 29, 258s
+   ... 45000 regions certified exactly, stack 17, 291s
+   ... 50000 regions certified exactly, stack 23, 327s
+   ... 55000 regions certified exactly, stack 12, 367s
+   ... 60000 regions certified exactly, stack 23, 403s
+   ... 65000 regions certified exactly, stack 29, 448s
+   ... 70000 regions certified exactly, stack 32, 487s
+CERTIFIED (exact arithmetic) {'regions': 74710, 'worst_bound': '-0.000500006371448094913', 'seconds': 517.3}

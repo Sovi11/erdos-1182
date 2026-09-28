@@ -1,0 +1,37 @@
+read 11117 connected graphs on 8 vertices
+      m=20 GOOD  UNSAT   565 rounds   169200 lazy     17.9s
+      m=20 GOOD  UNSAT   315 rounds    94200 lazy      6.6s
+      m=20 GOOD  UNSAT   335 rounds   100200 lazy      7.7s
+      m=20 GOOD  UNSAT   329 rounds    98400 lazy      7.3s
+      m=19 GOOD  UNSAT   217 rounds    64800 lazy      5.7s
+      m=19 GOOD  UNSAT   269 rounds    80400 lazy      7.4s
+      m=19 GOOD  UNSAT   173 rounds    51600 lazy      3.5s
+      m=19 GOOD  UNSAT   230 rounds    68700 lazy      4.6s
+      m=19 GOOD  UNSAT   211 rounds    63000 lazy      4.8s
+      m=19 GOOD  UNSAT   276 rounds    82500 lazy      6.2s
+      m=19 GOOD  UNSAT   147 rounds    43800 lazy      1.4s
+      m=19 GOOD  UNSAT   149 rounds    44400 lazy      1.6s
+      m=19 GOOD  UNSAT   269 rounds    80400 lazy      3.3s
+      m=19 GOOD  UNSAT   176 rounds    52500 lazy      3.0s
+      m=19 GOOD  UNSAT   125 rounds    37200 lazy      1.0s
+      m=19 GOOD  UNSAT   129 rounds    38400 lazy      1.0s
+   ... 1000/11117 graphs, 16 maximal good, 17 witnesses, 191s
+      m=18 GOOD  UNSAT   124 rounds    36900 lazy      1.1s
+      m=18 GOOD  UNSAT   234 rounds    69900 lazy      2.2s
+   ... 2000/11117 graphs, 18 maximal good, 17 witnesses, 239s
+   ... 3000/11117 graphs, 18 maximal good, 17 witnesses, 263s
+   ... 4000/11117 graphs, 18 maximal good, 17 witnesses, 281s
+   ... 5000/11117 graphs, 18 maximal good, 17 witnesses, 285s
+   ... 6000/11117 graphs, 18 maximal good, 17 witnesses, 292s
+   ... 7000/11117 graphs, 18 maximal good, 17 witnesses, 295s
+   ... 8000/11117 graphs, 18 maximal good, 17 witnesses, 295s
+   ... 9000/11117 graphs, 18 maximal good, 17 witnesses, 296s
+   ... 10000/11117 graphs, 18 maximal good, 17 witnesses, 296s
+   ... 11000/11117 graphs, 18 maximal good, 17 witnesses, 297s
+n=8 N=15 graphs=11117 good=9024  F(n)=11  f(n)=20  h(n)=18  {'unsat_runs': 18, 'sat_runs': 17, 'by_containment': 9006, 'by_pool': 2076, 'unsat_seconds': 86.10948850000204, 'sat_seconds': 33.11962960001256}  297s
+   good/total by edges: 7:23/23  8:89/89  9:236/236  10:486/486  11:814/814  12:1168/1169  13:1451/1454  14:1554/1579  15:1409/1515  16:1010/1290  17:542/970  18:196/658  19:42/400  20:4/220  21:0/114  22:0/56  23:0/24  24:0/11  25:0/5  26:0/2  27:0/1  28:0/1
+   ... certified 500/2093 bad verdicts, 22s
+   ... certified 1000/2093 bad verdicts, 46s
+   ... certified 1500/2093 bad verdicts, 73s
+   ... certified 2000/2093 bad verdicts, 107s
+   all 2093 bad verdicts certified independently in 115s

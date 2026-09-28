@@ -1,0 +1,360 @@
+K4, n=7, N=19: layers 6..11, cap 900s per graph, 6 workers, 60 circulant seeds
+   layer e=6: 11 good, 0 bad, 0 undecided of 11   (0 solver runs, 0s)
+      e= 7 FhG`G    deg=[5, 2, 2, 2, 1, 1, 1]  GOOD (UNSAT)  49 rounds    0.8s
+      e= 7 FItA?    deg=[5, 3, 2, 1, 1, 1, 1]  GOOD (UNSAT)  64 rounds    1.1s
+      e= 7 F?Bcw    deg=[4, 4, 2, 1, 1, 1, 1]  GOOD (UNSAT)  73 rounds    1.6s
+      e= 7 FkoK?    deg=[4, 3, 3, 1, 1, 1, 1]  GOOD (UNSAT)  94 rounds    1.7s
+      e= 7 FMpA?    deg=[5, 2, 2, 2, 1, 1, 1]  GOOD (UNSAT)  83 rounds    1.7s
+      e= 7 FhoI?    deg=[4, 3, 2, 2, 1, 1, 1]  GOOD (UNSAT)  56 rounds    1.3s
+      e= 7 FhoGO    deg=[4, 3, 2, 2, 1, 1, 1]  GOOD (UNSAT)  62 rounds    1.3s
+      e= 7 FiG`G    deg=[4, 3, 2, 2, 1, 1, 1]  GOOD (UNSAT)  50 rounds    0.7s
+      e= 7 FbW`?    deg=[4, 3, 2, 2, 1, 1, 1]  GOOD (UNSAT)  81 rounds    1.4s
+      e= 7 FHAgg    deg=[4, 3, 2, 2, 1, 1, 1]  GOOD (UNSAT)  85 rounds    1.7s
+      e= 7 FiO`G    deg=[4, 3, 2, 2, 1, 1, 1]  GOOD (UNSAT)  51 rounds    1.4s
+      e= 7 FsaC_    deg=[6, 2, 2, 1, 1, 1, 1]  GOOD (UNSAT)  159 rounds    4.0s
+      e= 7 Fg?hg    deg=[3, 3, 3, 2, 1, 1, 1]  GOOD (UNSAT)  83 rounds    1.9s
+      e= 7 FMoG_    deg=[3, 3, 3, 2, 1, 1, 1]  GOOD (UNSAT)  104 rounds    2.1s
+      e= 7 Fko`?    deg=[3, 3, 3, 2, 1, 1, 1]  GOOD (UNSAT)  72 rounds    1.6s
+      e= 7 FMoa?    deg=[4, 2, 2, 2, 2, 1, 1]  GOOD (UNSAT)  76 rounds    1.2s
+      e= 7 Fpq?_    deg=[4, 2, 2, 2, 2, 1, 1]  GOOD (UNSAT)  53 rounds    1.5s
+      e= 7 Fpq?G    deg=[4, 2, 2, 2, 2, 1, 1]  GOOD (UNSAT)  75 rounds    2.0s
+      e= 7 Fpa?g    deg=[4, 2, 2, 2, 2, 1, 1]  GOOD (UNSAT)  75 rounds    1.7s
+      e= 7 FIo`G    deg=[3, 3, 2, 2, 2, 1, 1]  GOOD (UNSAT)  47 rounds    1.5s
+      e= 7 FhoG_    deg=[3, 3, 2, 2, 2, 1, 1]  GOOD (UNSAT)  59 rounds    2.3s
+      e= 7 FhD@G    deg=[3, 3, 2, 2, 2, 1, 1]  GOOD (UNSAT)  96 rounds    2.1s
+      e= 7 FhoGG    deg=[3, 3, 2, 2, 2, 1, 1]  GOOD (UNSAT)  78 rounds    3.1s
+      e= 7 Fk_`G    deg=[3, 3, 2, 2, 2, 1, 1]  GOOD (UNSAT)  46 rounds    1.1s
+      e= 7 Fh_gG    deg=[3, 3, 2, 2, 2, 1, 1]  GOOD (UNSAT)  104 rounds    2.6s
+      e= 7 FXAGg    deg=[3, 3, 2, 2, 2, 1, 1]  GOOD (UNSAT)  114 rounds    2.1s
+      e= 7 FMo`?    deg=[3, 3, 2, 2, 2, 1, 1]  GOOD (UNSAT)  68 rounds    1.8s
+      e= 7 FpQO_    deg=[3, 3, 2, 2, 2, 1, 1]  GOOD (UNSAT)  84 rounds    2.8s
+      e= 7 FIc`G    deg=[3, 2, 2, 2, 2, 2, 1]  GOOD (UNSAT)  57 rounds    1.3s
+      e= 7 FMo@G    deg=[3, 2, 2, 2, 2, 2, 1]  GOOD (UNSAT)  77 rounds    1.8s
+      e= 7 FPq?g    deg=[3, 2, 2, 2, 2, 2, 1]  GOOD (UNSAT)  107 rounds    2.2s
+      e= 7 FK_h_    deg=[3, 2, 2, 2, 2, 2, 1]  GOOD (UNSAT)  138 rounds    3.9s
+      e= 7 FhCKG    deg=[2, 2, 2, 2, 2, 2, 2]  GOOD (UNSAT)  168 rounds   12.0s
+   layer e=7: 33 good, 0 bad, 0 undecided of 33   (33 solver runs, 22s)
+      e= 8 FE|A?    deg=[4, 4, 3, 2, 1, 1, 1]  GOOD (UNSAT)  114 rounds    2.4s
+      e= 8 FMtA?    deg=[5, 3, 3, 2, 1, 1, 1]  GOOD (UNSAT)  112 rounds    3.2s
+      e= 8 FexA?    deg=[5, 3, 3, 2, 1, 1, 1]  GOOD (UNSAT)  129 rounds    3.9s
+      e= 8 FupA?    deg=[5, 4, 2, 2, 1, 1, 1]  GOOD (UNSAT)  132 rounds    4.8s
+      e= 8 FjKGO    deg=[4, 3, 3, 3, 1, 1, 1]  GOOD (UNSAT)  132 rounds    3.9s
+      e= 8 FmpA?    deg=[6, 3, 2, 2, 1, 1, 1]  GOOD (UNSAT)  192 rounds    7.3s
+      e= 8 FH?NW    deg=[5, 3, 2, 2, 2, 1, 1]  GOOD (UNSAT)  100 rounds    2.9s
+      e= 8 F\CoG    deg=[4, 4, 3, 2, 1, 1, 1]  GOOD (UNSAT)  193 rounds    8.8s
+      e= 8 F[EoG    deg=[4, 3, 3, 3, 1, 1, 1]  GOOD (UNSAT)  163 rounds    6.4s
+      e= 8 Fepa?    deg=[5, 3, 2, 2, 2, 1, 1]  GOOD (UNSAT)  85 rounds    3.6s
+      e= 8 Fh?Dw    deg=[5, 3, 2, 2, 2, 1, 1]  GOOD (UNSAT)  152 rounds    4.5s
+      e= 8 F`?Fw    deg=[6, 2, 2, 2, 2, 1, 1]  GOOD (UNSAT)  222 rounds    8.0s
+      e= 8 FmW`?    deg=[4, 4, 2, 2, 2, 1, 1]  GOOD (UNSAT)  96 rounds    3.1s
+      e= 8 FhDb?    deg=[4, 4, 2, 2, 2, 1, 1]  GOOD (UNSAT)  116 rounds    5.5s
+      e= 8 Flg`?    deg=[5, 3, 2, 2, 2, 1, 1]  GOOD (UNSAT)  218 rounds    7.1s
+      e= 8 FXAgg    deg=[4, 4, 2, 2, 2, 1, 1]  GOOD (UNSAT)  195 rounds    6.8s
+      e= 8 Fewa?    deg=[4, 3, 3, 2, 2, 1, 1]  GOOD (UNSAT)  93 rounds    2.4s
+      e= 8 FxUA?    deg=[4, 3, 3, 2, 2, 1, 1]  GOOD (UNSAT)  191 rounds    4.9s
+      e= 8 FeoJ?    deg=[4, 3, 3, 2, 2, 1, 1]  GOOD (UNSAT)  91 rounds    3.9s
+      e= 8 FEtB?    deg=[4, 3, 3, 2, 2, 1, 1]  GOOD (UNSAT)  90 rounds    2.4s
+      e= 8 FxaGG    deg=[4, 3, 3, 2, 2, 1, 1]  GOOD (UNSAT)  104 rounds    3.8s
+      e= 8 FFwG_    deg=[4, 4, 2, 2, 2, 1, 1]  GOOD (UNSAT)  311 rounds   10.1s
+      e= 8 FxSI?    deg=[4, 3, 3, 2, 2, 1, 1]  GOOD (UNSAT)  198 rounds    7.2s
+      e= 8 FxSQ?    deg=[4, 3, 3, 2, 2, 1, 1]  GOOD (UNSAT)  216 rounds    6.9s
+      e= 8 Fhoh?    deg=[4, 3, 3, 2, 2, 1, 1]  GOOD (UNSAT)  137 rounds    3.4s
+      e= 8 FFwH?    deg=[4, 3, 3, 2, 2, 1, 1]  GOOD (UNSAT)  198 rounds    7.4s
+      e= 8 Fh?JW    deg=[4, 3, 3, 2, 2, 1, 1]  GOOD (UNSAT)  117 rounds    3.6s
+      e= 8 Fmo`?    deg=[4, 3, 3, 2, 2, 1, 1]  GOOD (UNSAT)  72 rounds    5.8s
+      e= 8 Fpa_g    deg=[4, 3, 3, 2, 2, 1, 1]  GOOD (UNSAT)  138 rounds    5.4s
+      e= 8 FjCHO    deg=[3, 3, 3, 3, 2, 1, 1]  GOOD (UNSAT)  160 rounds    5.1s
+      e= 8 FMs`?    deg=[3, 3, 3, 3, 2, 1, 1]  GOOD (UNSAT)  70 rounds    2.9s
+      e= 8 FFw`?    deg=[4, 3, 3, 2, 2, 1, 1]  GOOD (UNSAT)  178 rounds    7.2s
+      e= 8 FhogG    deg=[3, 3, 3, 3, 2, 1, 1]  GOOD (UNSAT)  203 rounds    5.4s
+      e= 8 FLg`G    deg=[5, 2, 2, 2, 2, 2, 1]  GOOD (UNSAT)  114 rounds    3.6s
+      e= 8 F`DbG    deg=[3, 3, 3, 3, 2, 1, 1]  GOOD (UNSAT)  135 rounds    6.8s
+      e= 8 FwaK_    deg=[5, 2, 2, 2, 2, 2, 1]  GOOD (UNSAT)  119 rounds    4.7s
+      e= 8 FxSAG    deg=[4, 3, 2, 2, 2, 2, 1]  GOOD (UNSAT)  127 rounds    4.9s
+      e= 8 FK{@G    deg=[4, 3, 2, 2, 2, 2, 1]  GOOD (UNSAT)  94 rounds    4.1s
+      e= 8 FxOY?    deg=[4, 3, 2, 2, 2, 2, 1]  GOOD (UNSAT)  176 rounds    8.4s
+      e= 8 FhFE?    deg=[4, 3, 2, 2, 2, 2, 1]  GOOD (UNSAT)  81 rounds    7.7s
+      e= 8 FsNA?    deg=[4, 3, 2, 2, 2, 2, 1]  GOOD (UNSAT)  115 rounds    5.0s
+      e= 8 FFwc?    deg=[3, 3, 3, 3, 2, 1, 1]  GOOD (UNSAT)  244 rounds   11.8s
+      e= 8 F_{p?    deg=[4, 3, 2, 2, 2, 2, 1]  GOOD (UNSAT)  105 rounds    5.0s
+      e= 8 FSYK_    deg=[4, 3, 2, 2, 2, 2, 1]  GOOD (UNSAT)  115 rounds    3.2s
+      e= 8 F_{Og    deg=[4, 3, 2, 2, 2, 2, 1]  GOOD (UNSAT)  74 rounds    3.6s
+      e= 8 FhDIO    deg=[4, 3, 2, 2, 2, 2, 1]  GOOD (UNSAT)  158 rounds    6.7s
+      e= 8 FFwGG    deg=[4, 3, 2, 2, 2, 2, 1]  GOOD (UNSAT)  167 rounds    6.3s
+      e= 8 FhT@G    deg=[4, 3, 2, 2, 2, 2, 1]  GOOD (UNSAT)  222 rounds   11.0s
+      e= 8 Fgogg    deg=[3, 3, 3, 2, 2, 2, 1]  GOOD (UNSAT)  182 rounds    8.3s
+      e= 8 F_sPg    deg=[3, 3, 3, 2, 2, 2, 1]  GOOD (UNSAT)  72 rounds    3.7s
+      e= 8 FHt@G    deg=[3, 3, 3, 2, 2, 2, 1]  GOOD (UNSAT)  191 rounds    9.2s
+      e= 8 FHFEG    deg=[3, 3, 3, 2, 2, 2, 1]  GOOD (UNSAT)  79 rounds    8.3s
+      e= 8 FxU?G    deg=[3, 3, 3, 2, 2, 2, 1]  GOOD (UNSAT)  122 rounds    6.0s
+      e= 8 FhMK?    deg=[3, 3, 3, 2, 2, 2, 1]  GOOD (UNSAT)  160 rounds    6.5s
+      e= 8 FhFK?    deg=[3, 3, 3, 2, 2, 2, 1]  GOOD (UNSAT)  184 rounds    8.5s
+      e= 8 FxOWO    deg=[3, 3, 3, 2, 2, 2, 1]  GOOD (UNSAT)  151 rounds   13.8s
+      e= 8 FFw_G    deg=[3, 3, 3, 2, 2, 2, 1]  GOOD (UNSAT)  124 rounds    5.3s
+      e= 8 FLJK?    deg=[3, 3, 3, 2, 2, 2, 1]  GOOD (UNSAT)  184 rounds   10.5s
+      e= 8 FHhGg    deg=[3, 3, 3, 2, 2, 2, 1]  GOOD (UNSAT)  224 rounds   11.9s
+      e= 8 F`EBW    deg=[4, 2, 2, 2, 2, 2, 2]  GOOD (UNSAT)  193 rounds    9.5s
+      e= 8 F_{PG    deg=[4, 2, 2, 2, 2, 2, 2]  GOOD (UNSAT)  143 rounds    9.8s
+      e= 8 Fh_gg    deg=[3, 3, 2, 2, 2, 2, 2]  GOOD (UNSAT)  217 rounds   14.8s
+      e= 8 FMo`G    deg=[3, 3, 2, 2, 2, 2, 2]  GOOD (UNSAT)  101 rounds    7.5s
+      e= 8 F`ooo    deg=[3, 3, 2, 2, 2, 2, 2]  GOOD (UNSAT)  93 rounds    6.7s
+      e= 8 FhEIG    deg=[3, 3, 2, 2, 2, 2, 2]  GOOD (UNSAT)  278 rounds   12.7s
+      e= 8 FhEK_    deg=[3, 3, 2, 2, 2, 2, 2]  GOOD (UNSAT)  255 rounds   11.7s
+      e= 8 FhEJ?    deg=[3, 3, 2, 2, 2, 2, 2]  GOOD (UNSAT)  238 rounds   21.6s
+   layer e=8: 67 good, 0 bad, 0 undecided of 67   (67 solver runs, 83s)
+      e= 9 FjtA?    deg=[6, 3, 3, 2, 2, 1, 1]  GOOD (UNSAT)  387 rounds   25.2s
+      e= 9 Fjt?O    deg=[5, 4, 3, 2, 2, 1, 1]  GOOD (UNSAT)  242 rounds   13.1s
+      e= 9 FzW`?    deg=[6, 4, 2, 2, 2, 1, 1]  GOOD (UNSAT)  306 rounds   50.3s
+      e= 9 Fz`a?    deg=[5, 4, 3, 2, 2, 1, 1]  GOOD (UNSAT)  207 rounds   20.8s
+      e= 9 FjsGO    deg=[5, 4, 3, 2, 2, 1, 1]  GOOD (UNSAT)  204 rounds   11.5s
+      e= 9 Fz`c?    deg=[4, 4, 4, 2, 2, 1, 1]  GOOD (UNSAT)  210 rounds   12.5s
+      e= 9 FjsG_    deg=[4, 4, 4, 2, 2, 1, 1]  GOOD (UNSAT)  271 rounds   16.0s
+      e= 9 FzWa?    deg=[5, 5, 2, 2, 2, 1, 1]  GOOD (UNSAT)  291 rounds   76.2s
+      e= 9 FjuA?    deg=[5, 3, 3, 3, 2, 1, 1]  GOOD (UNSAT)  229 rounds   13.0s
+      e= 9 FXSx?    deg=[5, 3, 3, 3, 2, 1, 1]  GOOD (UNSAT)  327 rounds   13.8s
+      e= 9 Fv`c?    deg=[5, 3, 3, 3, 2, 1, 1]  GOOD (UNSAT)  332 rounds   16.8s
+      e= 9 Fju?O    deg=[4, 4, 3, 3, 2, 1, 1]  GOOD (UNSAT)  212 rounds   14.2s
+      e= 9 FjsH?    deg=[4, 4, 3, 3, 2, 1, 1]  GOOD (UNSAT)  201 rounds   13.9s
+      e= 9 FXSwG    deg=[4, 4, 3, 3, 2, 1, 1]  GOOD (UNSAT)  350 rounds   20.6s
+      e= 9 FjuC?    deg=[4, 4, 3, 3, 2, 1, 1]  GOOD (UNSAT)  175 rounds    9.3s
+      e= 9 FlkG_    deg=[4, 4, 3, 3, 2, 1, 1]  GOOD (UNSAT)  368 rounds   29.8s
+      e= 9 F~a?G    deg=[5, 3, 3, 3, 2, 1, 1]  GOOD (UNSAT)  182 rounds   92.1s
+      e= 9 Fz`_G    deg=[4, 4, 3, 3, 2, 1, 1]  GOOD (UNSAT)  256 rounds   36.8s
+      e= 9 FXSwO    deg=[4, 4, 3, 3, 2, 1, 1]  GOOD (UNSAT)  464 rounds   25.8s
+      e= 9 Fju@?    deg=[4, 3, 3, 3, 3, 1, 1]  GOOD (UNSAT)  227 rounds   15.3s
+      e= 9 Fv`_G    deg=[4, 3, 3, 3, 3, 1, 1]  GOOD (UNSAT)  387 rounds   19.1s
+      e= 9 Fv@h?    deg=[4, 3, 3, 3, 3, 1, 1]  GOOD (UNSAT)  330 rounds   15.5s
+      e= 9 Fr`s?    deg=[4, 3, 3, 3, 3, 1, 1]  GOOD (UNSAT)  219 rounds   13.7s
+      e= 9 FB}GO    deg=[6, 3, 2, 2, 2, 2, 1]  GOOD (UNSAT)  262 rounds   17.4s
+      e= 9 F~a@?    deg=[5, 4, 3, 3, 1, 1, 1]  GOOD (UNSAT)  340 rounds  259.0s
+      e= 9 FB}G_    deg=[5, 4, 2, 2, 2, 2, 1]  GOOD (UNSAT)  185 rounds   10.2s
+      e= 9 Fxec?    deg=[5, 4, 2, 2, 2, 2, 1]  GOOD (UNSAT)  300 rounds   17.2s
+      e= 9 F~_?g    deg=[4, 4, 3, 3, 2, 1, 1]  GOOD (UNSAT)  233 rounds  186.2s
+      e= 9 FzW_G    deg=[5, 4, 2, 2, 2, 2, 1]  GOOD (UNSAT)  150 rounds   31.8s
+      e= 9 FhMh?    deg=[5, 3, 3, 2, 2, 2, 1]  GOOD (UNSAT)  286 rounds   13.7s
+      e= 9 FjsAG    deg=[5, 3, 3, 2, 2, 2, 1]  GOOD (UNSAT)  211 rounds   11.1s
+      e= 9 F~aC?    deg=[6, 3, 3, 3, 1, 1, 1]  GOOD (UNSAT)  473 rounds  314.2s
+      e= 9 FB}H?    deg=[5, 3, 3, 2, 2, 2, 1]  GOOD (UNSAT)  198 rounds    7.7s
+      e= 9 FB}K?    deg=[5, 3, 3, 2, 2, 2, 1]  GOOD (UNSAT)  173 rounds    8.8s
+      e= 9 FyQAg    deg=[5, 3, 3, 2, 2, 2, 1]  GOOD (UNSAT)  341 rounds   13.5s
+      e= 9 FJyGO    deg=[5, 3, 3, 2, 2, 2, 1]  GOOD (UNSAT)  163 rounds    7.4s
+      e= 9 Flec?    deg=[5, 3, 3, 2, 2, 2, 1]  GOOD (UNSAT)  320 rounds   17.8s
+      e= 9 FjsGG    deg=[4, 4, 3, 2, 2, 2, 1]  GOOD (UNSAT)  159 rounds    7.4s
+      e= 9 F~AGG    deg=[4, 3, 3, 3, 3, 1, 1]  GOOD (UNSAT)  127 rounds  108.8s
+      e= 9 FhMgG    deg=[4, 4, 3, 2, 2, 2, 1]  GOOD (UNSAT)  218 rounds    9.7s
+      e= 9 FhMgO    deg=[4, 4, 3, 2, 2, 2, 1]  GOOD (UNSAT)  294 rounds   13.9s
+      e= 9 FyaAg    deg=[4, 4, 3, 2, 2, 2, 1]  GOOD (UNSAT)  322 rounds   14.0s
+      e= 9 FJyH?    deg=[4, 4, 3, 2, 2, 2, 1]  GOOD (UNSAT)  158 rounds    7.0s
+      e= 9 Fxea?    deg=[4, 4, 3, 2, 2, 2, 1]  GOOD (UNSAT)  283 rounds   17.7s
+      e= 9 F?~oO    deg=[5, 4, 2, 2, 2, 2, 1]  GOOD (UNSAT)  751 rounds   86.3s
+      e= 9 Fxe_O    deg=[4, 4, 3, 2, 2, 2, 1]  GOOD (UNSAT)  280 rounds   21.7s
+      e= 9 Fle__    deg=[4, 4, 3, 2, 2, 2, 1]  GOOD (UNSAT)  319 rounds   18.6s
+      e= 9 Fju?G    deg=[4, 3, 3, 3, 2, 2, 1]  GOOD (UNSAT)  151 rounds    7.9s
+      e= 9 Fle`?    deg=[4, 4, 3, 2, 2, 2, 1]  GOOD (UNSAT)  444 rounds   29.2s
+      e= 9 FhMi?    deg=[4, 3, 3, 3, 2, 2, 1]  GOOD (UNSAT)  242 rounds   11.5s
+      e= 9 Fz@cO    deg=[4, 4, 3, 2, 2, 2, 1]  GOOD (UNSAT)  131 rounds   22.2s
+      e= 9 FhMk?    deg=[4, 3, 3, 3, 2, 2, 1]  GOOD (UNSAT)  244 rounds   12.5s
+      e= 9 FyIAg    deg=[4, 3, 3, 3, 2, 2, 1]  GOOD (UNSAT)  280 rounds   12.4s
+      e= 9 FhMg_    deg=[4, 3, 3, 3, 2, 2, 1]  GOOD (UNSAT)  267 rounds   14.4s
+      e= 9 Flea?    deg=[4, 3, 3, 3, 2, 2, 1]  GOOD (UNSAT)  301 rounds   14.4s
+      e= 9 FhdW_    deg=[4, 3, 3, 3, 2, 2, 1]  GOOD (UNSAT)  456 rounds   22.8s
+      e= 9 Fv@cO    deg=[4, 3, 3, 3, 2, 2, 1]  GOOD (UNSAT)  210 rounds   14.1s
+      e= 9 FhNGO    deg=[4, 3, 3, 3, 2, 2, 1]  GOOD (UNSAT)  294 rounds   16.6s
+      e= 9 FJyK?    deg=[4, 3, 3, 3, 2, 2, 1]  GOOD (UNSAT)  148 rounds    8.2s
+      e= 9 Fhfa?    deg=[4, 3, 3, 3, 2, 2, 1]  GOOD (UNSAT)  269 rounds   18.2s
+      e= 9 Fhfc?    deg=[4, 3, 3, 3, 2, 2, 1]  GOOD (UNSAT)  261 rounds   10.6s
+      e= 9 FHS|?    deg=[4, 3, 3, 3, 2, 2, 1]  GOOD (UNSAT)  227 rounds   14.2s
+      e= 9 F~_Q?    deg=[4, 4, 4, 3, 1, 1, 1]  GOOD (UNSAT)  493 rounds  422.2s
+      e= 9 Fle_O    deg=[4, 3, 3, 3, 2, 2, 1]  GOOD (UNSAT)  271 rounds   16.8s
+      e= 9 FhdWG    deg=[4, 3, 3, 3, 2, 2, 1]  GOOD (UNSAT)  412 rounds   25.6s
+      e= 9 FyAIg    deg=[4, 3, 3, 3, 2, 2, 1]  GOOD (UNSAT)  392 rounds   20.1s
+      e= 9 FJyG_    deg=[4, 3, 3, 3, 2, 2, 1]  GOOD (UNSAT)  189 rounds    8.8s
+      e= 9 FhdY?    deg=[4, 3, 3, 3, 2, 2, 1]  GOOD (UNSAT)  393 rounds   21.1s
+      e= 9 FhUgG    deg=[4, 3, 3, 3, 2, 2, 1]  GOOD (UNSAT)  485 rounds   25.9s
+      e= 9 F?~q?    deg=[4, 4, 3, 2, 2, 2, 1]  GOOD (UNSAT)  667 rounds   93.6s
+      e= 9 FhNK?    deg=[3, 3, 3, 3, 3, 2, 1]  GOOD (UNSAT)  271 rounds   16.2s
+      e= 9 Fr@sO    deg=[3, 3, 3, 3, 3, 2, 1]  GOOD (UNSAT)  140 rounds   13.2s
+      e= 9 Fhd[?    deg=[3, 3, 3, 3, 3, 2, 1]  GOOD (UNSAT)  333 rounds   21.8s
+      e= 9 Fhf_O    deg=[3, 3, 3, 3, 3, 2, 1]  GOOD (UNSAT)  247 rounds   18.5s
+      e= 9 FxS`G    deg=[5, 3, 2, 2, 2, 2, 2]  GOOD (UNSAT)  217 rounds   10.4s
+      e= 9 FB{KG    deg=[5, 3, 2, 2, 2, 2, 2]  GOOD (UNSAT)  189 rounds   14.5s
+      e= 9 FByGo    deg=[5, 3, 2, 2, 2, 2, 2]  GOOD (UNSAT)  285 rounds   15.6s
+      e= 9 FhUk?    deg=[3, 3, 3, 3, 3, 2, 1]  GOOD (UNSAT)  384 rounds   31.0s
+      e= 9 FxCX_    deg=[4, 4, 2, 2, 2, 2, 2]  GOOD (UNSAT)  194 rounds   11.9s
+      e= 9 FGEFw    deg=[6, 2, 2, 2, 2, 2, 2]  GOOD (UNSAT)  355 rounds   35.0s
+      e= 9 FjSKG    deg=[4, 3, 3, 2, 2, 2, 2]  GOOD (UNSAT)  237 rounds   14.2s
+      e= 9 FBqgW    deg=[4, 4, 2, 2, 2, 2, 2]  GOOD (UNSAT)  255 rounds   36.0s
+      e= 9 FXQgg    deg=[4, 4, 2, 2, 2, 2, 2]  GOOD (UNSAT)  517 rounds   41.4s
+      e= 9 FXJGg    deg=[4, 4, 2, 2, 2, 2, 2]  GOOD (UNSAT)  607 rounds   32.0s
+      e= 9 FxSOg    deg=[4, 3, 3, 2, 2, 2, 2]  GOOD (UNSAT)  160 rounds    6.9s
+      e= 9 Fht@G    deg=[4, 3, 3, 2, 2, 2, 2]  GOOD (UNSAT)  349 rounds   20.0s
+      e= 9 FhdM?    deg=[4, 3, 3, 2, 2, 2, 2]  GOOD (UNSAT)  429 rounds   42.0s
+      e= 9 FxaGg    deg=[4, 3, 3, 2, 2, 2, 2]  GOOD (UNSAT)  256 rounds   25.3s
+      e= 9 Fp`gg    deg=[4, 3, 3, 2, 2, 2, 2]  GOOD (UNSAT)  373 rounds   19.5s
+      e= 9 Fpq_g    deg=[4, 3, 3, 2, 2, 2, 2]  GOOD (UNSAT)  199 rounds    8.7s
+      e= 9 FhYGo    deg=[4, 3, 3, 2, 2, 2, 2]  GOOD (UNSAT)  475 rounds   25.1s
+      e= 9 Fmo`G    deg=[4, 3, 3, 2, 2, 2, 2]  GOOD (UNSAT)  120 rounds   12.9s
+      e= 9 FBZEG    deg=[4, 3, 3, 2, 2, 2, 2]  GOOD (UNSAT)  240 rounds   12.1s
+      e= 9 FFw`G    deg=[4, 3, 3, 2, 2, 2, 2]  GOOD (UNSAT)  180 rounds   10.2s
+      e= 9 F~AGO    deg=[4, 3, 3, 3, 2, 2, 1]  GOOD (UNSAT)  137 rounds  122.5s
+      e= 9 FhdU?    deg=[4, 3, 3, 2, 2, 2, 2]  GOOD (UNSAT)  347 rounds   45.1s
+      e= 9 FMs`G    deg=[3, 3, 3, 3, 2, 2, 2]  GOOD (UNSAT)  106 rounds    8.7s
+      e= 9 FpUK_    deg=[4, 3, 3, 2, 2, 2, 2]  GOOD (UNSAT)  432 rounds   27.1s
+      e= 9 FhEM_    deg=[3, 3, 3, 3, 2, 2, 2]  GOOD (UNSAT)  345 rounds   27.0s
+      e= 9 Fhogg    deg=[3, 3, 3, 3, 2, 2, 2]  GOOD (UNSAT)  396 rounds   25.6s
+      e= 9 FhMIG    deg=[3, 3, 3, 3, 2, 2, 2]  GOOD (UNSAT)  228 rounds   18.7s
+      e= 9 FgqPg    deg=[3, 3, 3, 3, 2, 2, 2]  GOOD (UNSAT)  262 rounds   42.6s
+      e= 9 FlgGg    deg=[3, 3, 3, 3, 2, 2, 2]  GOOD (UNSAT)  405 rounds   28.4s
+      e= 9 FhEMG    deg=[3, 3, 3, 3, 2, 2, 2]  GOOD (UNSAT)  284 rounds   34.7s
+      e= 9 FlO[O    deg=[3, 3, 3, 3, 2, 2, 2]  GOOD (UNSAT)  558 rounds   56.7s
+      e= 9 FhcYG    deg=[3, 3, 3, 3, 2, 2, 2]  GOOD (UNSAT)  504 rounds   40.8s
+      e= 9 FhELO    deg=[3, 3, 3, 3, 2, 2, 2]  GOOD (UNSAT)  773 rounds   49.8s
+   layer e=9: 107 good, 0 bad, 0 undecided of 107   (107 solver runs, 645s)
+      e=10 F~`a?    deg=[5, 4, 4, 3, 2, 1, 1]  GOOD (UNSAT)  533 rounds  314.3s
+      e=10 F~H`?    deg=[6, 4, 3, 3, 2, 1, 1]  GOOD (UNSAT)  548 rounds  641.6s
+      e=10 Fl{GO    deg=[6, 3, 3, 3, 3, 1, 1]  GOOD (UNSAT)  1029 rounds  649.8s
+      e=10 FZSw_    deg=[5, 4, 3, 3, 3, 1, 1]  GOOD (UNSAT)  663 rounds  390.6s
+      e=10 FZSx?    deg=[5, 4, 3, 3, 3, 1, 1]  GOOD (UNSAT)  534 rounds  182.2s
+      e=10 F~Ha?    deg=[5, 5, 3, 3, 2, 1, 1]  UNDECIDED  535 rounds  902.7s
+      e=10 F~`c?    deg=[5, 4, 4, 3, 2, 1, 1]  UNDECIDED  524 rounds  927.8s
+      e=10 F~`__    deg=[4, 4, 4, 4, 2, 1, 1]  UNDECIDED  707 rounds  933.5s
+      e=10 FxqgG    deg=[4, 4, 4, 3, 3, 1, 1]  GOOD (UNSAT)  561 rounds  249.1s
+      e=10 F~@h?    deg=[5, 4, 3, 3, 3, 1, 1]  GOOD (UNSAT)  416 rounds  365.4s
+      e=10 F|ec?    deg=[6, 4, 3, 2, 2, 2, 1]  GOOD (UNSAT)  502 rounds   87.5s
+      e=10 F|e`?    deg=[5, 5, 3, 2, 2, 2, 1]  GOOD (UNSAT)  425 rounds   85.3s
+      e=10 F|e__    deg=[5, 4, 4, 2, 2, 2, 1]  GOOD (UNSAT)  321 rounds   34.3s
+      e=10 F~@gG    deg=[4, 4, 4, 3, 3, 1, 1]  GOOD (UNSAT)  303 rounds  293.3s
+      e=10 FyuK?    deg=[5, 4, 4, 2, 2, 2, 1]  GOOD (UNSAT)  693 rounds  101.1s
+      e=10 FZSwO    deg=[4, 4, 4, 3, 3, 1, 1]  GOOD (UNSAT)  623 rounds  330.9s
+      e=10 FlfO_    deg=[5, 4, 3, 3, 2, 2, 1]  GOOD (UNSAT)  471 rounds   35.8s
+      e=10 FyVI?    deg=[6, 3, 3, 3, 2, 2, 1]  GOOD (UNSAT)  705 rounds   62.9s
+      e=10 F^eG_    deg=[5, 4, 3, 3, 2, 2, 1]  GOOD (UNSAT)  451 rounds   39.0s
+      e=10 F|e_G    deg=[5, 4, 3, 3, 2, 2, 1]  GOOD (UNSAT)  408 rounds   55.3s
+      e=10 FyVK?    deg=[5, 4, 3, 3, 2, 2, 1]  GOOD (UNSAT)  454 rounds   41.9s
+      e=10 FPzp?    deg=[5, 4, 3, 3, 2, 2, 1]  GOOD (UNSAT)  528 rounds   42.3s
+      e=10 F~`_G    deg=[4, 4, 4, 3, 3, 1, 1]  GOOD (UNSAT)  488 rounds  607.4s
+      e=10 FyVGG    deg=[5, 4, 3, 3, 2, 2, 1]  GOOD (UNSAT)  443 rounds   47.0s
+      e=10 F~aK?    deg=[6, 3, 3, 3, 2, 2, 1]  GOOD (UNSAT)  597 rounds  302.2s
+      e=10 F|e_O    deg=[5, 4, 3, 3, 2, 2, 1]  GOOD (UNSAT)  281 rounds   49.8s
+      e=10 F^MG_    deg=[5, 4, 3, 3, 2, 2, 1]  GOOD (UNSAT)  433 rounds   53.1s
+      e=10 Fxf`?    deg=[5, 4, 3, 3, 2, 2, 1]  GOOD (UNSAT)  501 rounds  238.1s
+      e=10 F~@`O    deg=[5, 4, 3, 3, 2, 2, 1]  GOOD (UNSAT)  237 rounds  254.7s
+      e=10 F^eH?    deg=[4, 4, 4, 3, 2, 2, 1]  GOOD (UNSAT)  474 rounds   37.1s
+      e=10 FPzs?    deg=[4, 4, 4, 3, 2, 2, 1]  GOOD (UNSAT)  552 rounds   57.0s
+      e=10 FlfQ?    deg=[4, 4, 4, 3, 2, 2, 1]  GOOD (UNSAT)  551 rounds   54.8s
+      e=10 F^MGO    deg=[4, 4, 4, 3, 2, 2, 1]  GOOD (UNSAT)  395 rounds   57.7s
+      e=10 F~aH?    deg=[5, 4, 3, 3, 2, 2, 1]  GOOD (UNSAT)  427 rounds  280.2s
+      e=10 F?~wG    deg=[6, 5, 2, 2, 2, 2, 1]  UNDECIDED  392 rounds  916.8s
+      e=10 FO~oG    deg=[5, 4, 3, 3, 2, 2, 1]  GOOD (UNSAT)  906 rounds  287.5s
+      e=10 FyVH?    deg=[5, 3, 3, 3, 3, 2, 1]  GOOD (UNSAT)  386 rounds   34.8s
+      e=10 FyuGG    deg=[4, 4, 4, 3, 2, 2, 1]  GOOD (UNSAT)  551 rounds  130.9s
+      e=10 F?~y?    deg=[5, 5, 3, 2, 2, 2, 1]  UNDECIDED  339 rounds  922.9s
+      e=10 FlMh?    deg=[5, 3, 3, 3, 3, 2, 1]  GOOD (UNSAT)  836 rounds   68.4s
+      e=10 Flfc?    deg=[5, 3, 3, 3, 3, 2, 1]  GOOD (UNSAT)  518 rounds   30.5s
+      e=10 FhewG    deg=[5, 3, 3, 3, 3, 2, 1]  GOOD (UNSAT)  658 rounds   53.6s
+      e=10 F^eI?    deg=[4, 4, 3, 3, 3, 2, 1]  GOOD (UNSAT)  435 rounds   50.7s
+      e=10 F~aGG    deg=[5, 3, 3, 3, 3, 2, 1]  GOOD (UNSAT)  297 rounds  119.0s
+      e=10 FlfOO    deg=[4, 4, 3, 3, 3, 2, 1]  GOOD (UNSAT)  438 rounds   70.5s
+      e=10 FhewO    deg=[4, 4, 3, 3, 3, 2, 1]  GOOD (UNSAT)  522 rounds   51.5s
+      e=10 FlfP?    deg=[4, 4, 3, 3, 3, 2, 1]  GOOD (UNSAT)  555 rounds   49.2s
+      e=10 Fhe{?    deg=[4, 4, 3, 3, 3, 2, 1]  GOOD (UNSAT)  554 rounds   47.7s
+      e=10 Fxf_G    deg=[4, 4, 4, 3, 2, 2, 1]  GOOD (UNSAT)  574 rounds  479.8s
+      e=10 Flfa?    deg=[4, 4, 3, 3, 3, 2, 1]  GOOD (UNSAT)  495 rounds   42.2s
+      e=10 FlMgG    deg=[4, 4, 3, 3, 3, 2, 1]  GOOD (UNSAT)  780 rounds   98.7s
+      e=10 F~@cO    deg=[4, 4, 4, 3, 2, 2, 1]  GOOD (UNSAT)  295 rounds  598.3s
+      e=10 Fl{?W    deg=[5, 3, 3, 3, 3, 2, 1]  GOOD (UNSAT)  426 rounds  347.0s
+      e=10 FlMk?    deg=[4, 4, 3, 3, 3, 2, 1]  GOOD (UNSAT)  620 rounds   47.8s
+      e=10 FhDjO    deg=[4, 4, 3, 3, 3, 2, 1]  GOOD (UNSAT)  597 rounds  109.3s
+      e=10 Flf__    deg=[4, 4, 3, 3, 3, 2, 1]  GOOD (UNSAT)  469 rounds   40.2s
+      e=10 Flf`?    deg=[4, 4, 3, 3, 3, 2, 1]  GOOD (UNSAT)  608 rounds   44.9s
+      e=10 Fxf__    deg=[4, 4, 3, 3, 3, 2, 1]  GOOD (UNSAT)  437 rounds  184.9s
+      e=10 FJS|?    deg=[4, 4, 3, 3, 3, 2, 1]  GOOD (UNSAT)  298 rounds  229.6s
+      e=10 F^MGG    deg=[4, 4, 3, 3, 3, 2, 1]  GOOD (UNSAT)  364 rounds   95.1s
+      e=10 FO~s?    deg=[4, 4, 4, 3, 2, 2, 1]  GOOD (UNSAT)  742 rounds  659.9s
+      e=10 FlMi?    deg=[4, 3, 3, 3, 3, 3, 1]  GOOD (UNSAT)  463 rounds   51.8s
+      e=10 F^MI?    deg=[4, 4, 3, 3, 3, 2, 1]  GOOD (UNSAT)  625 rounds  161.2s
+      e=10 Fhey?    deg=[4, 3, 3, 3, 3, 3, 1]  GOOD (UNSAT)  689 rounds   86.5s
+      e=10 Flf_O    deg=[4, 3, 3, 3, 3, 3, 1]  GOOD (UNSAT)  497 rounds   45.0s
+      e=10 FO~q?    deg=[4, 4, 3, 3, 3, 2, 1]  GOOD (UNSAT)  867 rounds  255.2s
+      e=10 FjrE?    deg=[6, 4, 2, 2, 2, 2, 2]  GOOD (UNSAT)  426 rounds  124.7s
+      e=10 F~@_W    deg=[4, 4, 3, 3, 3, 2, 1]  GOOD (UNSAT)  330 rounds  333.4s
+      e=10 FGENw    deg=[6, 3, 3, 2, 2, 2, 2]  GOOD (UNSAT)  552 rounds   44.9s
+      e=10 FxUb?    deg=[5, 4, 3, 2, 2, 2, 2]  GOOD (UNSAT)  489 rounds   34.9s
+      e=10 FxUd?    deg=[5, 4, 3, 2, 2, 2, 2]  GOOD (UNSAT)  416 rounds   36.7s
+      e=10 FGeJw    deg=[5, 4, 3, 2, 2, 2, 2]  GOOD (UNSAT)  292 rounds   15.1s
+      e=10 F`EFw    deg=[6, 3, 3, 2, 2, 2, 2]  GOOD (UNSAT)  523 rounds   96.5s
+      e=10 FxKiO    deg=[5, 4, 3, 2, 2, 2, 2]  GOOD (UNSAT)  564 rounds   47.2s
+      e=10 FtTgO    deg=[4, 3, 3, 3, 3, 3, 1]  GOOD (UNSAT)  1027 rounds  332.9s
+      e=10 Fmqd?    deg=[5, 4, 3, 2, 2, 2, 2]  GOOD (UNSAT)  591 rounds   83.6s
+      e=10 FxVD?    deg=[4, 4, 4, 2, 2, 2, 2]  GOOD (UNSAT)  584 rounds   37.6s
+      e=10 FF{`G    deg=[4, 4, 4, 2, 2, 2, 2]  GOOD (UNSAT)  272 rounds   18.9s
+      e=10 FzSIG    deg=[5, 3, 3, 3, 2, 2, 2]  GOOD (UNSAT)  456 rounds   25.9s
+      e=10 FxeHO    deg=[4, 4, 4, 2, 2, 2, 2]  GOOD (UNSAT)  732 rounds   85.7s
+      e=10 FHENW    deg=[5, 3, 3, 3, 2, 2, 2]  GOOD (UNSAT)  510 rounds   28.8s
+      e=10 F`EVW    deg=[5, 3, 3, 3, 2, 2, 2]  GOOD (UNSAT)  504 rounds   32.5s
+      e=10 FhayG    deg=[5, 3, 3, 3, 2, 2, 2]  GOOD (UNSAT)  678 rounds   53.1s
+      e=10 F]mCG    deg=[5, 3, 3, 3, 2, 2, 2]  GOOD (UNSAT)  418 rounds   24.5s
+      e=10 FXJHg    deg=[5, 4, 3, 2, 2, 2, 2]  GOOD (UNSAT)  807 rounds  191.5s
+      e=10 F]uCG    deg=[5, 3, 3, 3, 2, 2, 2]  GOOD (UNSAT)  439 rounds   21.9s
+      e=10 F`MFW    deg=[5, 3, 3, 3, 2, 2, 2]  GOOD (UNSAT)  288 rounds   26.3s
+      e=10 FXJgg    deg=[5, 5, 2, 2, 2, 2, 2]  GOOD (UNSAT)  643 rounds  530.0s
+      e=10 FOx{_    deg=[4, 4, 3, 3, 2, 2, 2]  GOOD (UNSAT)  378 rounds   33.8s
+      e=10 Fowt_    deg=[4, 4, 3, 3, 2, 2, 2]  GOOD (UNSAT)  597 rounds   43.4s
+      e=10 FxSIW    deg=[4, 4, 3, 3, 2, 2, 2]  GOOD (UNSAT)  476 rounds   30.7s
+      e=10 Fgkx_    deg=[4, 4, 3, 3, 2, 2, 2]  GOOD (UNSAT)  625 rounds   46.9s
+      e=10 Fpq`g    deg=[4, 4, 3, 3, 2, 2, 2]  GOOD (UNSAT)  242 rounds   13.6s
+      e=10 FLsYG    deg=[4, 4, 3, 3, 2, 2, 2]  GOOD (UNSAT)  839 rounds   86.5s
+      e=10 FMpbG    deg=[5, 3, 3, 3, 2, 2, 2]  GOOD (UNSAT)  382 rounds  161.4s
+      e=10 Fh]IG    deg=[4, 4, 3, 3, 2, 2, 2]  GOOD (UNSAT)  523 rounds   39.0s
+      e=10 FhFIg    deg=[4, 4, 3, 3, 2, 2, 2]  GOOD (UNSAT)  900 rounds  110.5s
+      e=10 FxSqO    deg=[4, 4, 3, 3, 2, 2, 2]  GOOD (UNSAT)  727 rounds   76.4s
+      e=10 FhdYG    deg=[4, 4, 3, 3, 2, 2, 2]  GOOD (UNSAT)  921 rounds  137.4s
+      e=10 FhNHG    deg=[4, 4, 3, 3, 2, 2, 2]  GOOD (UNSAT)  616 rounds   40.6s
+      e=10 FsdoW    deg=[4, 4, 3, 3, 2, 2, 2]  GOOD (UNSAT)  949 rounds  108.3s
+      e=10 FF}@G    deg=[4, 4, 3, 3, 2, 2, 2]  GOOD (UNSAT)  416 rounds   76.1s
+      e=10 FHVf?    deg=[4, 4, 3, 3, 2, 2, 2]  GOOD (UNSAT)  656 rounds   92.1s
+      e=10 FlUk?    deg=[4, 3, 3, 3, 3, 3, 1]  UNDECIDED  1088 rounds  907.4s
+      e=10 FxckG    deg=[4, 4, 3, 3, 2, 2, 2]  GOOD (UNSAT)  1013 rounds  268.8s
+      e=10 FhNHO    deg=[4, 4, 3, 3, 2, 2, 2]  GOOD (UNSAT)  542 rounds  146.6s
+      e=10 FdZKO    deg=[4, 4, 3, 3, 2, 2, 2]  GOOD (UNSAT)  793 rounds   81.0s
+      e=10 F]rE?    deg=[5, 5, 2, 2, 2, 2, 2]  UNDECIDED  2127 rounds  912.3s
+      e=10 FhMJG    deg=[4, 3, 3, 3, 3, 2, 2]  GOOD (UNSAT)  692 rounds   51.9s
+      e=10 Fhowg    deg=[4, 3, 3, 3, 3, 2, 2]  GOOD (UNSAT)  529 rounds   79.2s
+      e=10 Fhf_g    deg=[4, 3, 3, 3, 3, 2, 2]  GOOD (UNSAT)  692 rounds  139.6s
+      e=10 FhFMO    deg=[4, 3, 3, 3, 3, 2, 2]  GOOD (UNSAT)  384 rounds   40.5s
+      e=10 FhcWw    deg=[4, 4, 3, 3, 2, 2, 2]  GOOD (UNSAT)  326 rounds  339.0s
+      e=10 FheoW    deg=[4, 3, 3, 3, 3, 2, 2]  GOOD (UNSAT)  744 rounds   97.3s
+      e=10 FheL_    deg=[4, 3, 3, 3, 3, 2, 2]  GOOD (UNSAT)  745 rounds  101.6s
+      e=10 FXVEG    deg=[4, 3, 3, 3, 3, 2, 2]  GOOD (UNSAT)  439 rounds   28.5s
+      e=10 FhEKw    deg=[4, 3, 3, 3, 3, 2, 2]  GOOD (UNSAT)  477 rounds  120.1s
+      e=10 FxEKW    deg=[4, 3, 3, 3, 3, 2, 2]  GOOD (UNSAT)  363 rounds   97.0s
+      e=10 FhEMg    deg=[4, 3, 3, 3, 3, 2, 2]  GOOD (UNSAT)  743 rounds  106.7s
+      e=10 FMjDO    deg=[4, 3, 3, 3, 3, 2, 2]  GOOD (UNSAT)  504 rounds   63.4s
+      e=10 FhUkG    deg=[4, 3, 3, 3, 3, 2, 2]  GOOD (UNSAT)  638 rounds   89.3s
+      e=10 FMowo    deg=[4, 4, 3, 3, 2, 2, 2]  GOOD (UNSAT)  1416 rounds  340.7s
+      e=10 Ffw`G    deg=[4, 3, 3, 3, 3, 2, 2]  GOOD (UNSAT)  292 rounds   17.0s
+      e=10 F`NBW    deg=[4, 3, 3, 3, 3, 2, 2]  GOOD (UNSAT)  308 rounds   29.9s
+      e=10 FhdQW    deg=[4, 3, 3, 3, 3, 2, 2]  GOOD (UNSAT)  1171 rounds  161.7s
+      e=10 FhEJW    deg=[4, 3, 3, 3, 3, 2, 2]  GOOD (UNSAT)  801 rounds  107.3s
+      e=10 FhMMG    deg=[3, 3, 3, 3, 3, 3, 2]  GOOD (UNSAT)  504 rounds   73.6s
+      e=10 F]MIO    deg=[4, 3, 3, 3, 3, 2, 2]  GOOD (UNSAT)  1031 rounds  148.0s
+      e=10 FMohg    deg=[3, 3, 3, 3, 3, 3, 2]  GOOD (UNSAT)  899 rounds  154.6s
+      e=10 Fms`G    deg=[4, 3, 3, 3, 3, 2, 2]  GOOD (UNSAT)  200 rounds  166.1s
+      e=10 FlBHo    deg=[3, 3, 3, 3, 3, 3, 2]  GOOD (UNSAT)  844 rounds  157.3s
+      e=10 FhUk_    deg=[3, 3, 3, 3, 3, 3, 2]  GOOD (UNSAT)  1075 rounds  249.9s
+   layer e=10: 125 good, 0 bad, 7 undecided of 132   (132 solver runs, 4115s)
+--- retry of the 7 undecided 10-edge graphs with cap 3000 s, 16:41:58 ---
+K4, n=7, N=19: layers 6..10, cap 3000s per graph, 7 workers, 60 circulant seeds
+   layer e=6: 11 good, 0 bad, 0 undecided of 11   (0 solver runs, 0s)
+   layer e=7: 33 good, 0 bad, 0 undecided of 33   (0 solver runs, 0s)
+   layer e=8: 67 good, 0 bad, 0 undecided of 67   (0 solver runs, 0s)
+   layer e=9: 107 good, 0 bad, 0 undecided of 107   (0 solver runs, 0s)
+      e=10 F~`c?    deg=[5, 4, 4, 3, 2, 1, 1]  GOOD (UNSAT)  526 rounds  947.3s
+      e=10 F~Ha?    deg=[5, 5, 3, 3, 2, 1, 1]  GOOD (UNSAT)  540 rounds 1025.5s
+      e=10 F~`__    deg=[4, 4, 4, 4, 2, 1, 1]  GOOD (UNSAT)  730 rounds 2507.5s
+      e=10 F]rE?    deg=[5, 5, 2, 2, 2, 2, 2]  UNDECIDED  2639 rounds 3000.1s
+      e=10 FlUk?    deg=[4, 3, 3, 3, 3, 3, 1]  UNDECIDED  1268 rounds 3002.1s
+      e=10 F?~wG    deg=[6, 5, 2, 2, 2, 2, 1]  UNDECIDED  436 rounds 3013.6s
+      e=10 F?~y?    deg=[5, 5, 3, 2, 2, 2, 1]  UNDECIDED  370 rounds 3022.1s
+   layer e=10: 128 good, 0 bad, 4 undecided of 132   (7 solver runs, 3023s)
+RESULT: no bad graph up to 10 edges; F_4(7) >= 9 if lower layers are clean: False

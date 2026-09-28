@@ -1,0 +1,32 @@
+read 11117 connected graphs on 8 vertices
+      m=20 GOOD  UNSAT   933 rounds   279600 lazy     31.8s
+      m=20 GOOD  UNSAT   490 rounds   146700 lazy      9.4s
+      m=20 GOOD  UNSAT   533 rounds   159600 lazy     11.2s
+      m=20 GOOD  UNSAT   556 rounds   166500 lazy     12.7s
+      m=19 GOOD  UNSAT   320 rounds    95700 lazy      8.8s
+      m=19 GOOD  UNSAT   364 rounds   108900 lazy     11.1s
+      m=19 GOOD  UNSAT   240 rounds    71700 lazy      4.5s
+      m=19 GOOD  UNSAT   261 rounds    78000 lazy      5.2s
+      m=19 GOOD  UNSAT   304 rounds    90900 lazy      7.9s
+      m=19 GOOD  UNSAT   401 rounds   120000 lazy     10.8s
+      m=19 GOOD  UNSAT   209 rounds    62400 lazy      1.9s
+      m=19 GOOD  UNSAT   225 rounds    67200 lazy      2.5s
+      m=19 GOOD  UNSAT   420 rounds   125700 lazy      6.4s
+      m=19 GOOD  UNSAT   219 rounds    65400 lazy      3.0s
+      m=19 GOOD  UNSAT   194 rounds    57900 lazy      1.6s
+      m=19 GOOD  UNSAT   207 rounds    61800 lazy      1.7s
+   ... 1000/11117 graphs, 16 maximal good, 23 witnesses, 346s
+      m=18 GOOD  UNSAT   170 rounds    50700 lazy      1.5s
+      m=18 GOOD  UNSAT   386 rounds   115500 lazy      4.3s
+   ... 2000/11117 graphs, 18 maximal good, 23 witnesses, 393s
+   ... 3000/11117 graphs, 18 maximal good, 23 witnesses, 415s
+   ... 4000/11117 graphs, 18 maximal good, 23 witnesses, 432s
+   ... 5000/11117 graphs, 18 maximal good, 23 witnesses, 435s
+   ... 6000/11117 graphs, 18 maximal good, 23 witnesses, 441s
+   ... 7000/11117 graphs, 18 maximal good, 23 witnesses, 444s
+   ... 8000/11117 graphs, 18 maximal good, 23 witnesses, 444s
+   ... 9000/11117 graphs, 18 maximal good, 23 witnesses, 445s
+   ... 10000/11117 graphs, 18 maximal good, 23 witnesses, 445s
+   ... 11000/11117 graphs, 18 maximal good, 23 witnesses, 446s
+n=8 N=15 graphs=11117  F(n)=11  f(n)=20  h(n)=18  {'unsat_runs': 18, 'sat_runs': 23, 'by_containment': 9006, 'by_pool': 2070, 'unsat_seconds': 136.12572679999357, 'sat_seconds': 94.41306499999337}  446s
+   good/total by edges: 7:23/23  8:89/89  9:236/236  10:486/486  11:814/814  12:1168/1169  13:1451/1454  14:1554/1579  15:1409/1515  16:1010/1290  17:542/970  18:196/658  19:42/400  20:4/220  21:0/114  22:0/56  23:0/24  24:0/11  25:0/5  26:0/2  27:0/1  28:0/1
