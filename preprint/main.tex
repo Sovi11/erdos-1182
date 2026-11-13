@@ -1,0 +1,295 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.6cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\E}{\mathbb{E}}
+\renewcommand{\P}{\mathbb{P}}
+\title{Two remarks on a Ramsey goodness problem of\\ Burr, Erd\H{o}s, Faudree, Rousseau and Schelp}
+\author{Pravar Kataria\\[2pt]\normalsize Mumbai, India\\\normalsize\texttt{pravarkataria@gmail.com}}
+\date{14 November 2026}
+\emergencystretch=2em
+\begin{document}
+\maketitle
+\begin{abstract}
+For a connected graph $G$ on $n$ vertices one always has $R(K_3,G)\ge 2n-1$; call $G$ \emph{good} if equality holds.
+Let $F(n)$ be the largest $q$ such that every connected graph with $n$ vertices and at most $q$ edges is good
+(Erd\H{o}s Problem \#1182). The recorded bounds are $\lfloor(17n+1)/15\rfloor\le F(n)\le 84n$. We observe that
+$F(n)\ge n+\lfloor (n-1)/6\rfloor$ for $n\ge 4$, and prove that $F(n)\le 11n/2$ for all large $n$, indeed
+$F(n)\le 5.03\,n$. The upper bound is a first-moment count over embeddings of a random regular graph into the
+complement of a blow-up of $C_5$, with a short computer-checked certificate, replayed in exact decimal
+arithmetic, that the exponent is negative. We also give explicit certificates $F(13)\le24,\dots,F(18)\le44$.
+\end{abstract}
+
+\noindent\textbf{MSC 2020:} 05C55, 05D10, 05C80. \quad
+\textbf{Keywords:} Ramsey goodness, triangle versus sparse graph, random regular graphs, first moment method.
+
+\paragraph{Use of AI tools.} This work was carried out with substantial assistance from large language models
+(Claude, Anthropic), which drafted arguments, code and text under the author's direction. The author chose the
+problem and the approaches, read every argument, ran and re-ran every computation, and takes full responsibility
+for the contents; the AI system is not an author. The results have not been refereed, and corrections are welcome.
+Section~\ref{sec:verify} lists the independent checks performed. Code, data and logs: Appendix~\ref{app}.
+
+\section{Background}
+Burr, Erd\H{o}s, Faudree, Rousseau and Schelp \cite{BEFRS} (see also Erd\H{o}s Problem \#1182 \cite{EP}) proved that every connected graph with $n\ge4$
+vertices and at most $(17n+1)/15$ edges is good, that is, $F(n)\ge\lfloor(17n+1)/15\rfloor$, and asked
+whether $F(n)/n\to\infty$. Brandt \cite{Br} answered this negatively: almost every $168$-regular graph is not
+good, so $F(n)<84n$ for large $n$. He states that a refined analysis, not presented, gives $11.75n$, and that he
+would expect $2<F(n)/n<6$ for large $n$. (We rely on a reconstruction of \cite{Br} linked from the forum thread of
+the problem; we have not seen the original.) Exact values for $n\le12$ are in \cite{BBH} (the underlying computations were independently re-verified, and
+extended to all graphs of order~$10$, in \cite{BGS}):
+$F(n)=2,5,7,8,11,11,16,18,23,23$ for $n=3,\dots,12$.
+
+\begin{theorem}\label{low} For every $n\ge4$, $F(n)\ge n+\lfloor (n-1)/6\rfloor$.\end{theorem}
+\begin{theorem}\label{up} There is $n_0$ such that $F(n)\le 11n/2$ for all $n\ge n_0$. Moreover $F(n)\le 5.03\,n$
+for all large $n$.\end{theorem}
+Thus Theorem~\ref{up} proves the upper half of Brandt's expectation. Both results improve constants only; that
+$F(n)=\Theta(n)$ was known. (Problem \#1182 also asks about the companion function $f(n)$, the largest number of
+edges of a good connected graph on $n$ vertices; a proof claim posted on the problem's forum
+\cite{Gu} asserts $f(n)=\Theta(n^{3/2}\sqrt{\log n})$. We do not consider $f$ here.)
+
+\section{The lower bound}
+Write $K_p\to(K_3,H)$ if every red/blue colouring of $E(K_p)$ contains a red triangle or a blue $H$.
+A \emph{suspended path} is a path whose internal vertices have degree two in the graph.
+\begin{lemma}[\cite{BEFRS}, Lemmas 1.3 and 1.4]\label{red}
+{\rm(a)} Let $G$ have order $n'$ and let $H$ arise from $G$ by deleting a vertex of degree one, or by replacing a
+suspended path of length three by one of length two. If $p\ge 2n'-1$ and $K_p\to(K_3,H)$ then $K_p\to(K_3,G)$.
+{\rm(b)} A connected graph with $\ell$ vertices and $\ell+k$ edges, $k\ge1$, with no vertex of degree one and no
+suspended path of length three, has $\ell\le5k$; for $k=0$ it is a triangle.
+\end{lemma}
+Part (a) is stated in \cite{BEFRS} for $p=2n'-1$ and applied there, as here, with a fixed larger $p$; the proof
+uses only that at least $n'$ vertices lie outside a blue copy of $H$.
+\begin{lemma}[Sidorenko \cite{Sid}; Goddard and Kleitman \cite{GK}]\label{sid}
+$R(K_3,H)\le 2e(H)+1$ for every graph $H$ without isolated vertices.\end{lemma}
+\begin{proof}[Proof of Theorem \ref{low}] Let $G$ be connected with $n\ge4$ vertices and $n+k$ edges, where
+$k\le (n-1)/6$, and suppose $K_{2n-1}\not\to(K_3,G)$. Trees are good \cite{Ch}, so $k\ge0$. Applying
+Lemma~\ref{red}(a) repeatedly (each step removes one vertex and one edge and preserves connectedness) we reach a
+connected graph $H$ with $\ell$ vertices and $\ell+k$ edges, with no vertex of degree one and no suspended path
+of length three, such that $K_{2n-1}\not\to(K_3,H)$. If $k=0$ then $H=K_3$ and $R(K_3,K_3)=6\le 2n-1$, a
+contradiction. If $k\ge1$ then $\ell\le5k$ by Lemma~\ref{red}(b), so $e(H)\le6k$ and Lemma~\ref{sid} gives
+$R(K_3,H)\le 12k+1\le 2n-1$, again a contradiction.\end{proof}
+\begin{remark} The argument of \cite{BEFRS} is the same with $R(K_3,H)\le |H|+2e(H)$ in place of Lemma~\ref{sid},
+which costs the constant $17/15$ instead of $7/6$. The new bound is never smaller than the old one $\lfloor(17n+1)/15\rfloor$, and is larger
+for $n=13,14,19$--$21,25$--$29$ and all $n\ge31$. The extremal cores are subdivisions of cubic multigraphs
+($\ell=5k$, $e=6k$); unless one can show $R(K_3,H)<2.4\,|H|$ for these, this route stops at $7n/6$, and it cannot
+pass $6n/5$.\end{remark}
+
+\section{The upper bound}
+\subsection{Reduction to assignments}
+Let $N=2n-1$ and let $F_n=C_5[k_0,\dots,k_4]$ be the blow-up of the $5$-cycle $0,1,2,3,4$ in which vertex $i$ is
+replaced by an independent set $V_i$ of size $k_i\in\{\lfloor N/5\rfloor,\lceil N/5\rceil\}$, $\sum k_i=N$, and
+$V_i,V_{i+1}$ are completely joined. $F_n$ is triangle-free. For a graph $H$ on $n$ vertices, call
+$c:V(H)\to\mathbb{Z}_5$ an \emph{assignment} if $|c^{-1}(i)|\le k_i$ for all $i$ and no edge of $H$ joins
+$c^{-1}(i)$ to $c^{-1}(i+1)$. An embedding of $H$ in $\overline{F_n}$ induces an assignment, and an assignment is
+realised by injecting each class into its part. Hence
+\begin{equation}\label{key}
+H \text{ connected with no assignment}\ \Longrightarrow\ R(K_3,H)>2n-1\ \Longrightarrow\ F(n)\le e(H)-1 .
+\end{equation}
+\subsection{First moment}
+Fix $d\ge3$ with $dn$ even and let $H$ be the random $d$-regular multigraph given by a uniform perfect matching of
+$V\times[d]$. Fix a map $c$ with class sizes $a_i=u_in$. For integers $m_{ii},m_{i,i+2}\ge0$ with
+$2m_{ii}+m_{i,i+2}+m_{i-2,i}=da_i$, the number of perfect matchings with $m_{ii}$ pairs inside class $i$,
+$m_{i,i+2}$ pairs between classes $i$ and $i+2$, and none between adjacent classes, is
+\[
+\prod_i (da_i)!\Big/\Big(\prod_i 2^{m_{ii}}m_{ii}!\ \prod_i m_{i,i+2}!\Big),
+\]
+out of $(dn)!/(2^{dn/2}(dn/2)!)$ in all. (We checked this count against simulation for $n=6,8$.) Put
+$m=xn$ and $\mathcal{H}(u)=-\sum u_i\ln u_i$. By Stirling's formula, uniformly in $u$ and $x$, the probability of
+this type is $\exp\{n\,\Phi_d(u,x)+O(\ln n)\}$ with
+\[
+\Phi_d(u,x)=d\sum_iu_i\ln u_i+\tfrac d2\ln d-\sum_i x_{ii}\ln(2x_{ii})-\sum_i x_{i,i+2}\ln x_{i,i+2}.
+\]
+There are at most $e^{n\mathcal{H}(u)}$ maps with profile $u$, and polynomially many profiles and types. Writing
+$X$ for the number of assignments, and $P_\gamma=\{u\in\mathbb{R}^5:\sum u_i=1,\ 0\le u_i\le\gamma\}$,
+\begin{equation}\label{fm}
+\E X\le n^{O(1)}\exp\Big\{n\max_{u\in P_{\gamma_n}}\Psi_d(u)\Big\},\qquad
+\Psi_d(u)=-(d-1)\mathcal{H}(u)+\tfrac d2\ln d+T_d(u),
+\end{equation}
+where $\gamma_n=\max k_i/n\le\lceil(2n-1)/5\rceil/n\le 0.4+3/(5n)$ and
+$T_d(u)=\max\{-\sum x_{ii}\ln(2x_{ii})-\sum x_{i,i+2}\ln x_{i,i+2}\}$ over $x\ge0$ with
+$2x_{ii}+x_{i,i+2}+x_{i-2,i}=du_i$. (Two checks: if no pairs are forbidden the same computation gives exponent
+$0$; for two classes with no edges between them it gives the classical $(1-d/2)\mathcal{H}(u)$.)
+\subsection{A certificate that the exponent is negative}
+\begin{lemma}\label{dual} For every $\lambda\in\mathbb{R}^5$ and every $u$,
+\[T_d(u)\le d\sum_i\lambda_iu_i+\tfrac12\sum_ie^{-1-2\lambda_i}+\sum_ie^{-1-\lambda_i-\lambda_{i+2}} .\]
+\end{lemma}
+\begin{proof} For feasible $x$ add $\sum_i\lambda_i(du_i-2x_{ii}-x_{i,i+2}-x_{i-2,i})=0$ to the objective and
+maximise over each coordinate of $x\ge0$ separately: $\sup_{t\ge0}\{-t\ln(2t)-2\lambda t\}=\tfrac12e^{-1-2\lambda}$ and
+$\sup_{t\ge0}\{-t\ln t-\mu t\}=e^{-1-\mu}$.\end{proof}
+For fixed $\lambda$ the resulting upper bound for $\Psi_d$ is $(d-1)\sum u_i\ln u_i$ plus an affine function of
+$u$, hence convex. On a region $\{l\le u\le r,\ \sum u_i=1\}$ its maximum is therefore attained at a vertex, and the
+vertices are the points with all but one coordinate equal to a bound. A branch-and-bound over such regions, with
+$\lambda$ chosen (in any way) for each region, certifies an upper bound for $\max\Psi_d$ using only evaluations of
+$\exp$ and $\ln$. The program \texttt{certify.py} (Appendix~\ref{app}) does this by bisection of the longest side. Its output:
+\begin{center}\begin{tabular}{llll}\toprule
+random graph&region&certified&regions\\\midrule
+$12$-regular&$P_{0.401}$&$\Psi_{12}\le-0.05$&2\,390\\
+$11$-regular&$P_{0.401}$&$\Psi_{11}\le-0.05$&5\,555\\
+$10$-regular&$P_{0.4}$&fails: $\max\Psi_{10}\approx+0.003$&\\
+$10$-regular $\cup\ G(n,0.03n)$&$P_{0.4001}$&exponent $\le-5\cdot10^{-4}$&74\,710\\\bottomrule
+\end{tabular}\end{center}
+In the last row the $0.03n$ independent uniformly random extra edges avoid the forbidden pairs with probability at
+most $(1-\varphi)^{0.03n}$, where $\varphi\ge2\sum_iu_iu_{i+1}\ge2\sum_il_il_{i+1}$ on the region, and the two
+random graphs are independent. The program \texttt{certify\_exact.py} replays the search with every accepted bound
+evaluated in $100$-digit decimal arithmetic: the floating-point region bounds are converted exactly, so the
+vertices are enumerated exactly, and $\ln$, $\exp$ are correctly rounded, so nothing rests on rounding luck. It
+accepts the same regions.
+\begin{proof}[Proof of Theorem \ref{up}] Let $d=11$ and let $n\ge600$ be even, so that $\gamma_n\le0.401$. By
+\eqref{fm} and the certificate, $\E X\le n^{O(1)}e^{-0.05n}\to0$. The random multigraph is simple with probability
+bounded away from zero, and a uniform random $d$-regular graph is a.a.s.\ connected for $d\ge3$ \cite{Bo,Wo}. Hence
+for large even $n$ some connected $11$-regular graph on $n$ vertices has no assignment, and \eqref{key} gives
+$F(n)\le11n/2-1$. For odd $n\ge1001$ take such a graph on $n-1$ vertices with respect to the parts of $F_n$ (their sizes,
+at most $(2n+3)/5$, are at most $0.401(n-1)$) and add a pendant vertex; an assignment of the new graph restricts to
+one of the old, so $F(n)\le11(n-1)/2$. For the second statement use the union of a random $10$-regular graph and
+$0.03n$ random edges, which has at most $5.03n$ edges and contains a connected spanning subgraph; here
+$n\ge6000$ ensures $\gamma_n\le0.4001$ (and $n\ge10^4$ suffices for odd $n$ with the pendant-vertex step).\end{proof}
+\begin{remark}[Why $C_5$, and the limit of the method] For uniform blow-ups of the Andr\'asfai graphs on $8,11,14,17$
+vertices, of $C_7$, the Petersen graph, $C_{13}(1,5)$ and the Clebsch graph, the analogous exponent is still
+positive at $d=16$. This is what one expects: an assignment is a set of $n$ of the $2n-1$ vertices of the witness,
+and the first moment is controlled by how few edges such a set can span. Erd\H{o}s conjectured that every
+triangle-free graph on $N$ vertices has $N/2$ vertices spanning at most $N^2/50$ edges, with blow-ups of $C_5$
+extremal. For $C_5$ the exponent changes sign at $d\approx10.03$ (and at $c\approx6.13$ for $G(n,cn)$), so
+about $5.02n$ is the end of this road.\end{remark}
+\begin{remark}[Small $n$]\label{rem:small} An exhaustive search for the sparsest connected graph with no assignment reproduces the
+exact value of $F(n)$ for $n=4,5,8,9,10,11,12$ (for instance the Wagner graph for $n=8$ and the circulant
+$C_{12}(2,3)$ for $n=12$). For $n=6,7$ the extremal witnesses are instead the Andr\'asfai graph on $11$ vertices
+(against $K_{3,3}$) and $C_{13}(1,5)$. The same search gives $F(13)\le24$, from $C_{12}(2,3)$ plus a pendant
+vertex, and this is best possible for blow-ups of $C_5$ on $25$ vertices; further
+$F(14)\le29$, $F(15)\le33$, $F(16)\le39$, $F(17)\le43$, $F(18)\le44$.\end{remark}
+
+
+\section{Independent verification}\label{sec:verify}
+Besides the checks built into the original programs (Appendix~\ref{app}), the following were carried out on
+14 November 2026 with code that shares nothing with the search programs (directory \texttt{checks/}).
+\begin{enumerate}
+\item \emph{Certificates re-run.} \texttt{certify\_exact.py} was re-run from a clean environment: $d=12$ and $d=11$
+on $P_{0.401}$ accept $2\,390$ and $5\,555$ regions with worst bounds $-0.0513782516\ldots$ and
+$-0.0500818189\ldots$, and the combined certificate for $5.03n$ (\texttt{10 0.4001 0.0005 0.03}) accepts
+$74\,710$ regions with worst bound $-0.000500006371\ldots$, all exactly as reported in Appendix~\ref{app}.
+\item \emph{The matching count.} For $(n,d)=(4,3),(4,2),(6,2)$ all perfect matchings of $V\times[d]$ were
+enumerated ($10\,395$, $105$, $10\,395$), and for every class-size profile ($70$, $70$, $210$ profiles) the number
+of matchings with no pair between cyclically adjacent classes was compared with the formula of Section~3.2. All
+agree exactly.
+\item \emph{The exponent.} A separate implementation computes $T_d(u)$ by convex duality and maximises
+$\Psi_d$ over $P_\gamma$ from $40$ random starts, giving $\max\Psi_{11}\approx-0.0985$ and
+$\max\Psi_{12}\approx-0.2062$ on $P_{0.401}$, and $\max\Psi_{10}\approx+0.0034$ on $P_{0.4}$, in agreement with the
+values in Appendix~\ref{app}.
+\item \emph{Small-$n$ certificates.} A thirty-line depth-first search confirms that each graph in the table of
+Appendix~\ref{app} is connected, has the stated number of edges, and has no assignment for the stated part sizes.
+\end{enumerate}
+
+\section{Open questions}
+The gap is now $n+\lfloor(n-1)/6\rfloor\le F(n)\le 5.03n$. Brandt expected $2<F(n)/n<6$ for large $n$; the upper
+half is proved here, and the lower half would require goodness of all connected graphs with average degree
+up to $4$. The remarks above indicate that the present lower-bound route stops at $7n/6$ and the
+$C_5$-blow-up route at about $5.02n$; improving either seems to need a new idea. It would also be interesting to
+extend the exact values of \cite{BBH} beyond $n=12$; our certificates give upper bounds for $13\le n\le18$.
+
+\appendix
+\section{Reproducibility: the certificate, its output, and the small-$n$ certificates}\label{app}
+All code, JSON results and logs are in the repository
+\url{https://github.com/Sovi11/erdos-1182} (files named below live in \texttt{code/}, \texttt{results/} and
+\texttt{logs/}). Everything runs on a laptop with \texttt{python-sat}, \texttt{networkx}, \texttt{numpy},
+\texttt{scipy}.
+
+\subsection{The certificate algorithm}
+Input: $d$, a cap $\gamma$, a margin $\delta$, optionally $\varepsilon$. Let $P=\{u\in\mathbb R^5:\sum u_i=1,\
+0\le u_i\le\gamma\}$. For a box $R=\{l\le u\le r\}$ define
+\begin{multline*}
+B_R(u)=(d-1)\sum_i u_i\ln u_i+d\sum_i\lambda_iu_i+\tfrac d2\ln d+\tfrac12\sum_ie^{-1-2\lambda_i}\\
++\sum_ie^{-1-\lambda_i-\lambda_{i+2}}\ \Big[+\varepsilon\ln\big(1-2\textstyle\sum_il_il_{i+1}\big)\Big],
+\end{multline*}
+where $\lambda\in\mathbb R^5$ is any vector (the program takes $\lambda_i=-\ln\mu_i-\tfrac12$ with $\mu$ the
+stationary point of the inner problem at the centre of $R$; a poor choice only makes the bound weaker, never
+invalid). By Lemma~\ref{dual}, $\Psi_d(u)\le B_R(u)$ on $R\cap P$, and $B_R$ is convex, so
+$\max_{R\cap P}\Psi_d\le\max_{V}B_R$ where $V$ is the vertex set of the polytope $R\cap P$. Every vertex of
+$\{l\le u\le r,\ \sum u_i=1\}$ has at most one coordinate strictly between its bounds, so $V$ is contained in the set
+of at most $5\cdot2^4=80$ points obtained by fixing four coordinates at $l_i$ or $r_i$ and solving for the fifth,
+keeping those that lie in $[l_j,r_j]$. The algorithm keeps a stack of boxes, initially $[0,\gamma]^5$; it pops a
+box, discards it if $\sum l>1$ or $\sum r<1$ (then $R\cap P=\emptyset$), accepts it if $\max_VB_R\le-\delta$, and
+otherwise bisects its longest side and pushes both halves. Termination with an empty stack proves
+$\max_P\Psi_d\le-\delta$ (or, with $\varepsilon$, the same for the combined exponent). The bracketed term uses
+$\varphi(u)=2\sum_iu_iu_{i+1}\ge2\sum_il_il_{i+1}$ on $R$, valid because $u\ge l\ge0$.
+
+\subsection{Arithmetic}
+\texttt{certify.py} runs the search in double precision. \texttt{certify\_exact.py} then \emph{replays} it:
+the box bounds $l,r$, which are binary floating-point numbers, are converted to \texttt{decimal.Decimal} exactly;
+the vertices are computed exactly from them; $\lambda$ (whose accuracy is irrelevant) is converted exactly; and
+$B_R$ is evaluated with Python's \texttt{decimal} module at 100 significant digits, whose \texttt{ln} and
+\texttt{exp} are correctly rounded. A box is accepted only if $B_R+10^{-80}\le-\delta$. Since each evaluation is a
+few hundred operations on numbers of size at most $10^3$, the accumulated rounding error is below $10^{-90}$, and
+the slack $10^{-80}$ absorbs it. The cap is passed as a decimal string and rounded \emph{up} to the next float, so
+the certified polytope contains $P_\gamma$. The two programs accept exactly the same boxes.
+
+\subsection{Output}
+\begin{center}\footnotesize\begin{tabular}{@{}llrl@{}}\toprule
+command & claim & boxes & worst bound\\\midrule
+\texttt{certify\_exact.py 12 0.401 0.05} & $\Psi_{12}\le-0.05$ on $P_{0.401}$ & 2\,390 & $-0.05137825$\\
+\texttt{certify\_exact.py 11 0.401 0.05} & $\Psi_{11}\le-0.05$ on $P_{0.401}$ & 5\,555 & $-0.05008182$\\
+\texttt{certify\_exact.py 10 0.4001 0.0005 0.03} & exponent $\le-5\cdot10^{-4}$ on $P_{0.4001}$ & 74\,710 & $-0.00050000637$\\
+\texttt{certify.py 10 0.4 0.0001} & fails (see text) & &\\\bottomrule
+\end{tabular}\end{center}
+In the last row a box of side $10^{-7}$ still has bound $-9.7\cdot10^{-5}>-10^{-4}$, consistent with
+$\max\Psi_{10}>0$. The three certified runs take 12 s, 28 s and 517 s on a laptop. Full logs are in \texttt{logs/}. For comparison, a local optimiser (\texttt{fm2.py}, SLSQP from 60 starts) finds
+$\max\Psi_{11}\approx-0.0985$ at $u\approx(0.401,0,0.401,0.189,0.009)$ and $\max\Psi_{10}\approx+0.0034$; an
+independent numerical optimisation by a different system gave $-0.099$ and $+0.00336$. The certificate is looser
+than the truth because the dual bound is not tight, but it is what is proved.
+
+\subsection{Checks of the exponent}
+(i) With no forbidden pairs the same formula must give $\Psi\equiv0$ (all assignments are valid); the code returns
+$|\Psi+\mathcal H|<10^{-12}$ at test points. (ii) The exact expected number of valid assignments from the matching
+count agrees with a Monte Carlo estimate over uniformly random matchings: $n=6,d=3$, caps $(3,2,2,2,2)$:
+$157.80$ vs $156.2$ ($3000$ samples); $n=6,d=4$: $61.03$ vs $60.1$; $n=8,d=3$, caps $(3,3,3,3,3)$: $1085.0$ vs
+$1044$ ($400$ samples). (iii) A direct experiment: of four random $d$-regular graphs on $n=28$ vertices, $0$ of $4$
+were unplaceable for $d\le6$ and $4$ of $4$ for $d\ge7$.
+
+\subsection{Small $n$: certificates in graph6 form}
+For Remark~\ref{rem:small} the search (\texttt{c5top.py}) is a second counterexample-guided loop: an outer SAT solver proposes a
+connected graph $H$ with at most $e$ edges (rows of the adjacency matrix lexicographically sorted, connectivity by
+lazily added cut clauses), an inner solver looks for an assignment and, if one exists, returns the one with fewest
+vertex pairs in adjacent classes, which yields the clause ``$H$ has an edge among these pairs''. When no assignment
+exists, $H$ is a certificate and $e$ is lowered; when the outer solver reports UNSAT at level $e$, no certificate
+with $\le e$ edges exists for that part-size vector. The certificates are independently checked by
+\texttt{c5verify.py}, which uses no SAT solver: it enumerates assignments by depth-first search (each vertex after
+the first has at most three admissible classes). They are, as graph6 strings on $n$ vertices, with the part sizes $(k_0,\dots,k_4)$ listed in the cyclic order
+of the $5$-cycle of $F_n$, so that an assignment may not place the two ends of an edge of $H$ in classes $i$ and
+$i\pm1 \pmod 5$ (the convention of Section~3.1):
+\begin{center}\footnotesize\begin{tabular}{@{}rlll@{}}\toprule
+$n$ & bound, parts & certificate (graph6) & status\\\midrule
+13 & $F(13)\le24$, $(5,5,5,5,5)$ & \verb|LhG_WdADIQbCPP| $=C_{12}(2,3)$ + pendant & minimal (all $C_5$ blow-ups)\\
+14 & $F(14)\le29$, $(5,6,6,5,5)$ & \verb|M?Ciah__[KpSkAz??| & time-limited\\
+15 & $F(15)\le33$, $(5,6,6,6,6)$ & \verb|N???GskWrhN?dUg`YC?| & time-limited\\
+16 & $F(16)\le39$, $(5,7,7,6,6)$ & \verb|OlSggUDOhAaDAD`AgOlAD| $=C_{16}(1,3,8)$ & time-limited\\
+17 & $F(17)\le43$, $(6,7,7,6,7)$ & \verb|P???W_dKaUigd_i@WNMPCscC| & time-limited\\
+18 & $F(18)\le44$, $(7,7,7,7,7)$ & \verb|QzKWWKB_Y@cBCBA@__WCB_ON?_W| $=C_{18}(1,2,9)$ & time-limited\\\bottomrule
+\end{tabular}\end{center}
+Each row can be verified by hand-written code in a few lines: decode the graph, check it is connected with
+bound$+1$ edges, and search all assignments into five classes with the given capacities and no edge between
+cyclically adjacent classes; \texttt{checks/check\_small\_n\_certificates.py} is such a check. For $n\le12$ the same search reproduces $F(n)$ exactly, and the SAT classification of
+all connected graphs of order $\le9$ (\texttt{goodpar.py}; $242\,773$ good graphs of order 9, every ``not good''
+verdict re-checked against its explicit witness by \texttt{rmgood.check\_witness\_m}) reproduces Tables 1 and 2 of
+\cite{BBH}.
+
+\begin{thebibliography}{9}
+\bibitem{BEFRS} S. A. Burr, P. Erd\H{o}s, R. J. Faudree, C. C. Rousseau, R. H. Schelp, An extremal problem in
+generalized Ramsey theory, \emph{Ars Combin.} 10 (1980), 193--203.
+\bibitem{Br} S. Brandt, Expanding graphs and Ramsey numbers, preprint A 96--24, FU Berlin, 1996.
+\bibitem{BBH} S. Brandt, G. Brinkmann, T. Harmuth, All Ramsey numbers $r(K_3,G)$ for connected graphs of order 9,
+\emph{Electron. J. Combin.} 5 (1998), \#R7.
+\bibitem{BGS} G. Brinkmann, J. Goedgebeur, J.-C. Schlage-Puchta, Ramsey numbers $R(K_3,G)$ for graphs of order
+$10$, preprint (2012), arXiv:1208.0501.
+\bibitem{Sid} A. F. Sidorenko, The Ramsey number of an $N$-edge graph versus triangle is at most $2N+1$,
+\emph{J. Combin. Theory Ser. B} 58 (1993), 185--196.
+\bibitem{GK} W. Goddard, D. J. Kleitman, An upper bound for the Ramsey numbers $r(K_3,G)$, \emph{Discrete Math.}
+125 (1994), 177--182.
+\bibitem{Ch} V. Chv\'atal, Tree-complete graph Ramsey numbers, \emph{J. Graph Theory} 1 (1977), 93.
+\bibitem{Bo} B. Bollob\'as, \emph{Random Graphs}, 2nd ed., Cambridge University Press, 2001.
+\bibitem{Gu} Q. Gu, proof claim for Erd\H{o}s Problem \#1182, \url{https://www.erdosproblems.com/forum/thread/1182/proof-claims}, 2026.
+\bibitem{EP} T. F. Bloom, Erd\H{o}s Problem \#1182, \url{https://www.erdosproblems.com/1182}.
+\bibitem{Wo} N. C. Wormald, Models of random regular graphs, in \emph{Surveys in Combinatorics 1999}, 239--298.
+\end{thebibliography}
+\end{document}
