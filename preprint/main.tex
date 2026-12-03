@@ -11,7 +11,7 @@
 \renewcommand{\P}{\mathbb{P}}
 \title{Two remarks on a Ramsey goodness problem of\\ Burr, Erd\H{o}s, Faudree, Rousseau and Schelp}
 \author{Pravar Kataria\\[2pt]\normalsize Mumbai, India\\\normalsize\texttt{pravarkataria@gmail.com}}
-\date{14 November 2026}
+\date{Version 2, 4 December 2026 (version 1: 14 November 2026)}
 \emergencystretch=2em
 \begin{document}
 \maketitle
@@ -22,7 +22,8 @@ Let $F(n)$ be the largest $q$ such that every connected graph with $n$ vertices 
 $F(n)\ge n+\lfloor (n-1)/6\rfloor$ for $n\ge 4$, and prove that $F(n)\le 11n/2$ for all large $n$, indeed
 $F(n)\le 5.03\,n$. The upper bound is a first-moment count over embeddings of a random regular graph into the
 complement of a blow-up of $C_5$, with a short computer-checked certificate, replayed in exact decimal
-arithmetic, that the exponent is negative. We also give explicit certificates $F(13)\le24,\dots,F(18)\le44$.
+arithmetic, that the exponent is negative. We also give explicit certificates $F(13)\le24,\dots,F(18)\le44$. Along the way we note that a structural
+lemma used for the 1980 lower bound needs an additional hypothesis, and we supply the missing step.
 \end{abstract}
 
 \noindent\textbf{MSC 2020:} 05C55, 05D10, 05C80. \quad
@@ -34,13 +35,19 @@ problem and the approaches, read every argument, ran and re-ran every computatio
 for the contents; the AI system is not an author. The results have not been refereed, and corrections are welcome.
 Section~\ref{sec:verify} lists the independent checks performed. Code, data and logs: Appendix~\ref{app}.
 
+\paragraph{Changes in version 2.} Version 1 deduced Theorem~\ref{low} from Lemma 1.4 of \cite{BEFRS}, which is
+false as stated (Remark~\ref{rem:core}); an independent review found this. Version 2 adds Lemma~\ref{pend} and the
+hypothesis ``no pendant triangle'' to Lemma~\ref{core}, which restores Theorem~\ref{low} unchanged. It also
+corrects the description of the argument of \cite{BEFRS}, a misstated sanity check, and an overstated minimality
+claim, and credits the bound $F(13)\le25$ to \cite{Br}. Theorem~\ref{up} is unchanged.
+
 \section{Background}
 Burr, Erd\H{o}s, Faudree, Rousseau and Schelp \cite{BEFRS} (see also Erd\H{o}s Problem \#1182 \cite{EP}) proved that every connected graph with $n\ge4$
 vertices and at most $(17n+1)/15$ edges is good, that is, $F(n)\ge\lfloor(17n+1)/15\rfloor$, and asked
 whether $F(n)/n\to\infty$. Brandt \cite{Br} answered this negatively: almost every $168$-regular graph is not
 good, so $F(n)<84n$ for large $n$. He states that a refined analysis, not presented, gives $11.75n$, and that he
-would expect $2<F(n)/n<6$ for large $n$. (We rely on a reconstruction of \cite{Br} linked from the forum thread of
-the problem; we have not seen the original.) Exact values for $n\le12$ are in \cite{BBH} (the underlying computations were independently re-verified, and
+would expect $2<F(n)/n<6$ for large $n$. (We worked from a reconstruction of \cite{Br} linked from the forum
+thread of the problem.) Exact values for $n\le12$ are in \cite{BBH} (the underlying computations were independently re-verified, and
 extended to all graphs of order~$10$, in \cite{BGS}):
 $F(n)=2,5,7,8,11,11,16,18,23,23$ for $n=3,\dots,12$.
 
@@ -55,25 +62,63 @@ edges of a good connected graph on $n$ vertices; a proof claim posted on the pro
 \section{The lower bound}
 Write $K_p\to(K_3,H)$ if every red/blue colouring of $E(K_p)$ contains a red triangle or a blue $H$.
 A \emph{suspended path} is a path whose internal vertices have degree two in the graph.
-\begin{lemma}[\cite{BEFRS}, Lemmas 1.3 and 1.4]\label{red}
-{\rm(a)} Let $G$ have order $n'$ and let $H$ arise from $G$ by deleting a vertex of degree one, or by replacing a
+\begin{lemma}[\cite{BEFRS}, Lemma 1.3]\label{red}
+Let $G$ have order $n'$ and let $H$ arise from $G$ by deleting a vertex of degree one, or by replacing a
 suspended path of length three by one of length two. If $p\ge 2n'-1$ and $K_p\to(K_3,H)$ then $K_p\to(K_3,G)$.
-{\rm(b)} A connected graph with $\ell$ vertices and $\ell+k$ edges, $k\ge1$, with no vertex of degree one and no
-suspended path of length three, has $\ell\le5k$; for $k=0$ it is a triangle.
 \end{lemma}
-Part (a) is stated in \cite{BEFRS} for $p=2n'-1$ and applied there, as here, with a fixed larger $p$; the proof
-uses only that at least $n'$ vertices lie outside a blue copy of $H$.
+Lemma~\ref{red} is stated in \cite{BEFRS} for $p=2n'-1$ and applied there, as here, with a fixed larger $p$; the
+proof uses only that at least $n'$ vertices lie outside a blue copy of $H$.
+
+A \emph{pendant triangle} is a triangle $uab$ in which $a$ and $b$ have degree two.
+\begin{lemma}\label{pend}
+Let $G$ have order $n'\ge4$ and contain a pendant triangle $uab$, and let $H=G-\{a,b\}$. If $p\ge2n'-1$ and
+$K_p\to(K_3,H)$, then $K_p\to(K_3,G)$.
+\end{lemma}
+\begin{proof} Fix a red/blue colouring of $K_p$ with no red triangle and a blue copy $\sigma(H)$ of $H$. Let
+$x=\sigma(u)$ and let $X$ be the $p-n'+2\ge n'+1$ vertices outside $\sigma(H)$, split as $X=X_R\cup X_B$ by the
+colour of their edge to $x$. If $X_B$ spans a blue edge $yy'$, then $a\mapsto y$, $b\mapsto y'$ extends $\sigma$ to
+a blue $G$. Otherwise $X_B$ is a red clique, so $|X_B|\le2$ and $|X_R|\ge n'-1$. Being a red neighbourhood, $X_R$
+is a blue clique; if $|X_R|\ge n'$ it contains a blue $K_{n'}\supseteq G$. Hence $|X_R|=n'-1$ and $X_B=\{y_1,y_2\}$
+with $y_1y_2$ red. If some $y_t$ is blue to two vertices $r\ne r'$ of $X_R$, embed $G-a$ in the blue clique $X_R$
+with $u\mapsto r$ and $b\mapsto r'$, and put $a\mapsto y_t$. Otherwise each $y_t$ is red to at least $n'-2$ of the
+$n'-1$ vertices of $X_R$; since $2(n'-2)>n'-1$, some $r\in X_R$ is red to both, and $ry_1y_2$ is a red
+triangle.\end{proof}
+
+\begin{lemma}[\cite{BEFRS}, Lemma 1.4, with an added hypothesis]\label{core}
+Let $H$ be a connected graph with $\ell$ vertices and $\ell+k$ edges, with no vertex of degree one and no suspended
+path of length three. If $k=0$ then $H=K_3$. If $k\ge1$ and $H$ has no pendant triangle, then $\ell\le5k$.
+\end{lemma}
+\begin{proof} If $k=0$, $H$ is a cycle, and a cycle of length at least four contains a suspended path of length
+three. Let $k\ge1$ and let $h$ be the number of vertices of degree at least three. Since $\sum_v(\deg v-2)=2k$, we
+have $1\le h\le2k$. Every vertex of degree two lies on a \emph{thread}, a maximal walk whose internal vertices have
+degree two and whose ends have degree at least three; counting ends, there are $\frac12\sum_{\deg v\ge3}\deg
+v=k+h$ threads. A thread that returns to its start has length at least three: length three is a pendant
+triangle, and length at least four contains a suspended path of length three. A thread with distinct ends and
+length at least three also contains one. So every thread has at most one internal vertex, and
+$\ell\le h+(k+h)\le5k$.\end{proof}
+\begin{remark}\label{rem:core} Without the hypothesis on pendant triangles, Lemma~\ref{core} (which is how
+\cite[Lemma 1.4]{BEFRS} is stated) is false: two triangles joined by an edge have $\ell=6$ and $k=1$, no vertex of
+degree one and no suspended path of length three. An exhaustive check of all graphs on at most seven vertices finds
+exactly this graph and two triangles joined by a path of length two as exceptions, and none without a pendant
+triangle. Without that hypothesis the best bound is $\ell\le6k+1$. The proof of the lower bound in \cite{BEFRS} uses
+their Lemma 1.4 in the same way, and Lemma~\ref{pend} repairs it too.\end{remark}
 \begin{lemma}[Sidorenko \cite{Sid}; Goddard and Kleitman \cite{GK}]\label{sid}
 $R(K_3,H)\le 2e(H)+1$ for every graph $H$ without isolated vertices.\end{lemma}
 \begin{proof}[Proof of Theorem \ref{low}] Let $G$ be connected with $n\ge4$ vertices and $n+k$ edges, where
-$k\le (n-1)/6$, and suppose $K_{2n-1}\not\to(K_3,G)$. Trees are good \cite{Ch}, so $k\ge0$. Applying
-Lemma~\ref{red}(a) repeatedly (each step removes one vertex and one edge and preserves connectedness) we reach a
-connected graph $H$ with $\ell$ vertices and $\ell+k$ edges, with no vertex of degree one and no suspended path
-of length three, such that $K_{2n-1}\not\to(K_3,H)$. If $k=0$ then $H=K_3$ and $R(K_3,K_3)=6\le 2n-1$, a
-contradiction. If $k\ge1$ then $\ell\le5k$ by Lemma~\ref{red}(b), so $e(H)\le6k$ and Lemma~\ref{sid} gives
-$R(K_3,H)\le 12k+1\le 2n-1$, again a contradiction.\end{proof}
-\begin{remark} The argument of \cite{BEFRS} is the same with $R(K_3,H)\le |H|+2e(H)$ in place of Lemma~\ref{sid},
-which costs the constant $17/15$ instead of $7/6$. The new bound is never smaller than the old one $\lfloor(17n+1)/15\rfloor$, and is larger
+$k\le (n-1)/6$, and suppose $K_{2n-1}\not\to(K_3,G)$. Trees are good \cite{Ch}, so $k\ge0$. Repeatedly apply one of
+the following steps: delete a vertex of degree one; shorten a suspended path of length three to length two; while
+the order is at least four, delete the two degree-two vertices of a pendant triangle. Each step keeps the graph
+connected and, by the contrapositives of Lemmas~\ref{red} and~\ref{pend} with $p=2n-1\ge2n'-1$, keeps
+$K_{2n-1}\not\to(K_3,\cdot)$. The first two steps keep the excess (edges minus vertices) and the third lowers it by
+one. Stop at a graph $H$ with $\ell$ vertices and excess $k'\le k$ that is a tree or to which no step applies. If
+$H$ is a tree, $R(K_3,H)=2\ell-1\le2n-1$ \cite{Ch}. If $k'=0$, then $H=K_3$ by Lemma~\ref{core} and
+$R(K_3,K_3)=6\le 2n-1$. If $k'\ge1$, then $H$ has order at least four and hence no pendant triangle, so
+$\ell\le5k'$ by Lemma~\ref{core}, $e(H)\le6k'\le6k$, and Lemma~\ref{sid} gives $R(K_3,H)\le 12k+1\le 2n-1$. Each
+case contradicts $K_{2n-1}\not\to(K_3,H)$.\end{proof}
+\begin{remark} \cite{BEFRS} reach the same kind of core but finish differently: they use
+$R(K_3,H)\le|H|+2e(H)$ only to show that a core must have many vertices of degree two, which they then delete one
+at a time, and this gives $n+\lfloor(2n+1)/15\rfloor=\lfloor(17n+1)/15\rfloor$. (Using $R(K_3,H)\le|H|+2e(H)$
+directly in the argument above would give only $n+\lfloor(2n-1)/17\rfloor$.) The new bound is never smaller than the old one $\lfloor(17n+1)/15\rfloor$, and is larger
 for $n=13,14,19$--$21,25$--$29$ and all $n\ge31$. The extremal cores are subdivisions of cubic multigraphs
 ($\ell=5k$, $e=6k$); unless one can show $R(K_3,H)<2.4\,|H|$ for these, this route stops at $7n/6$, and it cannot
 pass $6n/5$.\end{remark}
@@ -111,8 +156,8 @@ $X$ for the number of assignments, and $P_\gamma=\{u\in\mathbb{R}^5:\sum u_i=1,\
 \end{equation}
 where $\gamma_n=\max k_i/n\le\lceil(2n-1)/5\rceil/n\le 0.4+3/(5n)$ and
 $T_d(u)=\max\{-\sum x_{ii}\ln(2x_{ii})-\sum x_{i,i+2}\ln x_{i,i+2}\}$ over $x\ge0$ with
-$2x_{ii}+x_{i,i+2}+x_{i-2,i}=du_i$. (Two checks: if no pairs are forbidden the same computation gives exponent
-$0$; for two classes with no edges between them it gives the classical $(1-d/2)\mathcal{H}(u)$.)
+$2x_{ii}+x_{i,i+2}+x_{i-2,i}=du_i$. (Two checks: if no pairs are forbidden, every map is an assignment, and indeed the
+maximum of $\Phi_d$ over $x$ is then $0$, so the analogue of $\Psi_d$ is $\mathcal H(u)$; for two classes with no edges between them it gives the classical $(1-d/2)\mathcal{H}(u)$.)
 \subsection{A certificate that the exponent is negative}
 \begin{lemma}\label{dual} For every $\lambda\in\mathbb{R}^5$ and every $u$,
 \[T_d(u)\le d\sum_i\lambda_iu_i+\tfrac12\sum_ie^{-1-2\lambda_i}+\sum_ie^{-1-\lambda_i-\lambda_{i+2}} .\]
@@ -153,12 +198,14 @@ positive at $d=16$. This is what one expects: an assignment is a set of $n$ of t
 and the first moment is controlled by how few edges such a set can span. Erd\H{o}s conjectured that every
 triangle-free graph on $N$ vertices has $N/2$ vertices spanning at most $N^2/50$ edges, with blow-ups of $C_5$
 extremal. For $C_5$ the exponent changes sign at $d\approx10.03$ (and at $c\approx6.13$ for $G(n,cn)$), so
-about $5.02n$ is the end of this road.\end{remark}
+about $5.02n$ is the limit of this first-moment argument with blow-ups of $C_5$.\end{remark}
 \begin{remark}[Small $n$]\label{rem:small} An exhaustive search for the sparsest connected graph with no assignment reproduces the
 exact value of $F(n)$ for $n=4,5,8,9,10,11,12$ (for instance the Wagner graph for $n=8$ and the circulant
 $C_{12}(2,3)$ for $n=12$). For $n=6,7$ the extremal witnesses are instead the Andr\'asfai graph on $11$ vertices
-(against $K_{3,3}$) and $C_{13}(1,5)$. The same search gives $F(13)\le24$, from $C_{12}(2,3)$ plus a pendant
-vertex, and this is best possible for blow-ups of $C_5$ on $25$ vertices; further
+(against $K_{3,3}$) and $C_{13}(1,5)$. Brandt \cite{Br} already used blow-ups of $C_5$ as Ramsey graphs; his example
+$C_{13}(1,5)$ has no assignment into the balanced blow-up on $25$ vertices (we re-checked this), which gives
+$F(13)\le25$. The same search gives $F(13)\le24$, from $C_{12}(2,3)$ plus a pendant vertex, and this is best possible
+among blow-ups of $C_5$ on $25$ vertices with all parts of size at most $6$; further
 $F(14)\le29$, $F(15)\le33$, $F(16)\le39$, $F(17)\le43$, $F(18)\le44$.\end{remark}
 
 
@@ -178,6 +225,11 @@ agree exactly.
 $\Psi_d$ over $P_\gamma$ from $40$ random starts, giving $\max\Psi_{11}\approx-0.0985$ and
 $\max\Psi_{12}\approx-0.2062$ on $P_{0.401}$, and $\max\Psi_{10}\approx+0.0034$ on $P_{0.4}$, in agreement with the
 values in Appendix~\ref{app}.
+\item \emph{Lemma~\ref{core} (4 December 2026).} A brute-force pass over all labelled graphs on at most seven
+vertices (\texttt{checks/check\_core\_lemma.py}) confirms Remark~\ref{rem:core}: without the pendant-triangle
+hypothesis the bound $\ell\le5k$ fails ($90$ and $630$ labelled graphs on $6$ and $7$ vertices, the labelled copies
+of the two exceptions), and with it there are no failures. The same script set re-checks $F(13)\le25$ for
+$C_{13}(1,5)$ and the sanity check (i) of Appendix~\ref{app}.
 \item \emph{Small-$n$ certificates.} A thirty-line depth-first search confirms that each graph in the table of
 Appendix~\ref{app} is connected, has the stated number of edges, and has no assignment for the stated part sizes.
 \end{enumerate}
@@ -240,8 +292,10 @@ independent numerical optimisation by a different system gave $-0.099$ and $+0.0
 than the truth because the dual bound is not tight, but it is what is proved.
 
 \subsection{Checks of the exponent}
-(i) With no forbidden pairs the same formula must give $\Psi\equiv0$ (all assignments are valid); the code returns
-$|\Psi+\mathcal H|<10^{-12}$ at test points. (ii) The exact expected number of valid assignments from the matching
+(i) With no forbidden pairs every map is an assignment, so $\max_x\Phi_d$ must vanish (equivalently, the
+analogue of $\Psi_d$ equals $\mathcal H$). A direct numerical maximisation at random $u$ and $d$ gives
+$|\max_x\Phi_d|<10^{-15}$ (\texttt{checks/check\_exponent\_sanity.py}). Version 1 misstated this check as
+$\Psi\equiv0$. (ii) The exact expected number of valid assignments from the matching
 count agrees with a Monte Carlo estimate over uniformly random matchings: $n=6,d=3$, caps $(3,2,2,2,2)$:
 $157.80$ vs $156.2$ ($3000$ samples); $n=6,d=4$: $61.03$ vs $60.1$; $n=8,d=3$, caps $(3,3,3,3,3)$: $1085.0$ vs
 $1044$ ($400$ samples). (iii) A direct experiment: of four random $d$-regular graphs on $n=28$ vertices, $0$ of $4$
@@ -260,7 +314,7 @@ of the $5$-cycle of $F_n$, so that an assignment may not place the two ends of a
 $i\pm1 \pmod 5$ (the convention of Section~3.1):
 \begin{center}\footnotesize\begin{tabular}{@{}rlll@{}}\toprule
 $n$ & bound, parts & certificate (graph6) & status\\\midrule
-13 & $F(13)\le24$, $(5,5,5,5,5)$ & \verb|LhG_WdADIQbCPP| $=C_{12}(2,3)$ + pendant & minimal (all $C_5$ blow-ups)\\
+13 & $F(13)\le24$, $(5,5,5,5,5)$ & \verb|LhG_WdADIQbCPP| $=C_{12}(2,3)$ + pendant & minimal (parts $\le6$)\\
 14 & $F(14)\le29$, $(5,6,6,5,5)$ & \verb|M?Ciah__[KpSkAz??| & time-limited\\
 15 & $F(15)\le33$, $(5,6,6,6,6)$ & \verb|N???GskWrhN?dUg`YC?| & time-limited\\
 16 & $F(16)\le39$, $(5,7,7,6,6)$ & \verb|OlSggUDOhAaDAD`AgOlAD| $=C_{16}(1,3,8)$ & time-limited\\

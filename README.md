@@ -6,6 +6,12 @@ is good. The page records (17n + 1)/15 ≤ F(n) ≤ 84n.
 
 **Status: unrefereed.** Read everything here as claims to be checked. Corrections are welcome.
 
+**Correction (4 Dec 2026).** The first versions of this note proved claim 1 using Lemma 1.4 of Burr–Erdős–Faudree–
+Rousseau–Schelp (1980), which is **false as stated**: two triangles joined by an edge is a counterexample. Claim 1
+still holds. [Version 2 of the preprint](preprint/Kataria_Erdos1182_preprint.pdf) adds a pendant-triangle lemma and
+the missing hypothesis, which also repairs the 1980 proof. Claim 2 is unaffected. Details are in the preprint's
+"Changes in version 2". `note/note.pdf` and `BOUNDS.md` are the superseded September versions.
+
 **AI disclosure.** The arguments, code, computations and text were produced with Claude (Anthropic) under human
 direction. The human author has read and re-run them, and takes responsibility for posting them, but no specialist
 has checked them.
@@ -13,7 +19,8 @@ has checked them.
 ## Claims
 
 1. **F(n) ≥ n + ⌊(n − 1)/6⌋ for n ≥ 4.** Sidorenko's theorem R(K3, H) ≤ 2e(H) + 1 inserted into the 1980 reduction
-   of Burr, Erdős, Faudree, Rousseau and Schelp. Constant 17/15 → 7/6.
+   of Burr, Erdős, Faudree, Rousseau and Schelp, after repairing a gap in that reduction (pendant triangles; see the
+   correction above). Constant 17/15 → 7/6.
 2. **F(n) ≤ 11n/2 for all large n, and F(n) ≤ 5.03n.** First-moment count of the embeddings of a random regular graph
    into the complement of the balanced blow-up of C5; the exponent is negative, certified by a small branch and bound
    that is replayed in 100-digit exact arithmetic. Brandt (1996) proved 84n, announced 11.75n without proof, and
@@ -23,11 +30,11 @@ has checked them.
    classification reproduces their tables through n = 9, including the number of good graphs
    (1, 5, 18, 98, 772, 9 024, 242 773 for n = 3, …, 9).
 4. **Small n.** Blow-ups of C5, of the 11-vertex Andrásfai graph and of C13(1,5) reproduce the exact F(n) for every
-   n = 4, …, 12. Past the table: F(13) ≤ 24 (best possible for C5 blow-ups on 25 vertices), F(14) ≤ 29, F(15) ≤ 33,
+   n = 4, …, 12. Past the table: F(13) ≤ 24 (improving Brandt's F(13) ≤ 25; best possible among C5 blow-ups on 25 vertices with all parts ≤ 6), F(14) ≤ 29, F(15) ≤ 33,
    F(16) ≤ 39, F(17) ≤ 43, F(18) ≤ 44.
 
-Proofs of 1 and 2: [`note/note.pdf`](note/note.pdf) (four pages) and [`BOUNDS.md`](BOUNDS.md), which also lists what
-a referee should check.
+Proofs of 1 and 2: [`preprint/Kataria_Erdos1182_preprint.pdf`](preprint/Kataria_Erdos1182_preprint.pdf) (version 2).
+Independent checks are in [`checks/`](checks/).
 
 ## Reproduce
 
